@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toddler development plan, 12 to 36 months</title>
+<meta name="claude:search" content="An interactive month-by-month toddler development plan for ages 12 to 36 months, using Australian health guidance. Parents pick a month, tick off activities across seven development areas, mark watch-for skills as yes, emerging or not yet, and complete milestone checklists at 15, 18, 24, 30 and 36 months. It works like a child health record book and activity tracker, with a health schedule, act-early signs and a word log.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cheerful and friendly, like a good children's site, while the content stays clear for parents.
+   IDEA: each of the seven areas is a bright "sticker" colour; chunky rounded cards with hard drop shadows.
+   PICTURE: the month ruler as a row of candy-coloured tiles that fill with a rainbow bar as activities are ticked.
+   COLOUR and TYPE: warm cream with confetti dots; sunshine, grass, sky, grape, bubblegum, orange, teal and tomato; Fredoka headings with Nunito body.
+   LAYOUT: big bouncy masthead with a wavy edge and colour key, pill tabs, the ruler, then the month's areas as cards in two columns. */
+:root{color-scheme:light;--frame:#fff8e7;--ink:#2b2350;--dim:#6b6491;--card:#ffffff;--card2:#fff1f6;--line:#2b2350;--soft:#e9e2f5;
+--display:"Fredoka","Baloo 2","Comic Sans MS",system-ui,sans-serif;--mono:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
+--phos:#22b573;--amber:#ffc83d;--red:#ff5a5f;--paper:#2b2350;--paperink:#ffffff;--shadow:4px 4px 0 var(--line);--rad:22px;
+--confetti:radial-gradient(circle,#ff8fb1 2.5px,transparent 3px) 0 0/90px 90px,radial-gradient(circle,#7cc8ff 2.5px,transparent 3px) 30px 45px/90px 90px,radial-gradient(circle,#ffd23f 2.5px,transparent 3px) 60px 20px/90px 90px,radial-gradient(circle,#8be28b 2.5px,transparent 3px) 15px 70px/90px 90px}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--frame:#1d1838;--ink:#fff6e0;--dim:#c4bce6;--card:#2a2350;--card2:#352c63;--line:#0d0a1f;--soft:#3d3470;--paper:#ffc83d;--paperink:#2b2350}}
+:root[data-theme="dark"]{color-scheme:dark;--frame:#1d1838;--ink:#fff6e0;--dim:#c4bce6;--card:#2a2350;--card2:#352c63;--line:#0d0a1f;--soft:#3d3470;--paper:#ffc83d;--paperink:#2b2350}
+*{box-sizing:border-box;min-width:0}
+.pal-sen{--pb:#fff3b0;--pi:#4a3500;--pa:#e09b00;--po:#fff}
+.pal-mot{--pb:#c9f5d4;--pi:#0f4a2a;--pa:#1fa35c;--po:#fff}
+.pal-lan{--pb:#cfeaff;--pi:#0b3561;--pa:#1c7ed6;--po:#fff}
+.pal-thi{--pb:#e7d9ff;--pi:#3a1a6b;--pa:#7b3fe4;--po:#fff}
+.pal-soc{--pb:#ffd6e7;--pi:#5c1236;--pa:#e83e8c;--po:#fff}
+.pal-att{--pb:#ffe0c2;--pi:#5a2a00;--pa:#f76707;--po:#fff}
+.pal-sel{--pb:#c3f3ee;--pi:#074840;--pa:#0ca678;--po:#fff}
+.pal-hea{--pb:#ffd2cf;--pi:#5e0f0b;--pa:#e03131;--po:#fff}
+body{margin:0;background:var(--confetti),var(--frame);color:var(--ink);font:18px/1.55 var(--mono);overflow-x:clip}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,5.6vw,76px);font-weight:700;letter-spacing:-.01em;line-height:1;max-width:15ch}
+h1 .w{display:inline-block}
+h2{font-size:clamp(30px,3.8vw,50px)}
+h3{font-size:23px}
+.band{padding:clamp(22px,4vw,52px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+header{position:relative;padding-bottom:34px;background:linear-gradient(135deg,#ffd23f 0%,#ff9eb8 55%,#9ad7ff 100%);color:#2b2350;border-bottom:0}
+header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:28px;background:var(--frame);-webkit-mask:radial-gradient(circle at 20px 0,transparent 20px,#000 21px) 0 0/40px 28px repeat-x;mask:radial-gradient(circle at 20px 0,transparent 20px,#000 21px) 0 0/40px 28px repeat-x}
+.kick{display:inline-block;font:800 13px var(--mono);letter-spacing:.04em;text-transform:uppercase;background:#fff;color:#2b2350;border:2.5px solid #2b2350;border-radius:999px;padding:5px 14px;margin-bottom:16px;box-shadow:3px 3px 0 #2b2350;transform:rotate(-2deg)}
+header .dek{color:#2b2350;max-width:52ch;margin:18px 0 0;font-size:clamp(18px,1.6vw,20px);font-weight:600}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:28px;align-items:end}
+.keyrow{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:20px 0 0;font:700 14px var(--mono);color:#2b2350}
+.keyrow li{display:flex;align-items:center;gap:7px;background:#fff;border:2px solid #2b2350;border-radius:999px;padding:4px 12px 4px 5px}
+.keyrow i{width:18px;height:18px;border-radius:50%;background:var(--pa);border:2px solid #2b2350;flex:none}
+.agebox{background:#fff;color:#2b2350;border:3px solid #2b2350;border-radius:var(--rad);padding:18px;box-shadow:6px 6px 0 #2b2350;transform:rotate(1deg)}
+.agebox label{font:800 13px var(--mono);letter-spacing:.03em;text-transform:uppercase;color:#6b6491;display:block}
+.agebox .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px;align-items:center}
+.agebox input{font:600 16px var(--mono);border-radius:14px;border:2.5px solid #2b2350;padding:8px 10px;min-height:44px;background:#fff8e7;color:#2b2350;color-scheme:light}
+.agebox input[type=number]{width:84px}.agebox .row span label{display:inline;margin-right:6px}
+#ageOut{margin-top:10px;font-size:16px;font-weight:600}#ageOut button{margin-top:8px}
+nav.tabs{display:flex;gap:8px;overflow-x:auto;margin-top:28px;padding:4px 4px 8px;scrollbar-width:none}
+nav.tabs a{flex:none;color:#2b2350;background:rgba(255,255,255,.7);text-decoration:none;font:700 15px var(--mono);padding:10px 18px;min-height:44px;border:2.5px solid #2b2350;border-radius:999px;display:flex;align-items:center}
+nav.tabs a:hover{background:#fff;transform:translateY(-2px)}
+nav.tabs a[aria-current=page]{background:#2b2350;color:#fff;box-shadow:3px 3px 0 #fff}
+:focus-visible{outline:3px solid #7b3fe4;outline-offset:3px}
+.btn{font:800 15px var(--mono);border:2.5px solid var(--line);border-radius:999px;padding:10px 20px;min-height:44px;cursor:pointer;background:#7b3fe4;color:#fff;box-shadow:3px 3px 0 var(--line)}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--line)}.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--line)}
+.btn.sun{background:var(--amber);color:#2b2350}.btn.ghost{background:var(--card);color:var(--ink)}
+.view{display:none}.view.on{display:block}
+.ruler-wrap{display:flex;align-items:center;gap:8px}
+.ruler{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 6px 18px;flex:1;scrollbar-width:thin;scrollbar-color:var(--soft) transparent}
+.mcell{flex:none;scroll-snap-align:start;width:80px;border:2.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:18px;padding:9px 6px 10px;cursor:pointer;font:inherit;text-align:center;position:relative;box-shadow:3px 3px 0 var(--line)}
+.mcell:nth-child(6n+1){background:#fff3b0}.mcell:nth-child(6n+2){background:#ffd6e7}.mcell:nth-child(6n+3){background:#cfeaff}.mcell:nth-child(6n+4){background:#c9f5d4}.mcell:nth-child(6n+5){background:#e7d9ff}.mcell:nth-child(6n){background:#ffe0c2}
+.mcell{color:#2b2350}
+.mcell:hover{transform:translateY(-3px) rotate(-2deg)}
+.mcell b{display:block;font:700 30px/1 var(--display)}
+.mcell small{display:block;font-size:11px;font-weight:700;color:#5a5380;white-space:nowrap;margin-top:3px}
+.mcell .bar{height:8px;border-radius:99px;background:rgba(43,35,80,.15);margin-top:7px;overflow:hidden}
+.mcell .bar i{display:block;height:100%;background:linear-gradient(90deg,#ff5a5f,#ffc83d,#22b573,#1c7ed6,#7b3fe4);width:0}
+.mcell.cp::after{content:"★";position:absolute;top:-11px;right:-9px;background:var(--red);color:#fff;font:700 13px var(--display);width:26px;height:26px;border-radius:50%;display:grid;place-items:center;border:2px solid #2b2350}
+.mcell[aria-pressed=true]{background:#2b2350;color:#fff;transform:translateY(-4px) scale(1.06);box-shadow:4px 6px 0 #ff5a5f}.mcell[aria-pressed=true] small{color:#d8d0ff}.mcell[aria-pressed=true] .bar{background:rgba(255,255,255,.2)}
+.mcell.now{outline:4px dashed #ffc83d;outline-offset:4px}
+.arrow{flex:none;width:48px;height:48px;border-radius:50%;border:2.5px solid var(--line);background:var(--amber);color:#2b2350;font:700 24px var(--display);cursor:pointer;box-shadow:3px 3px 0 var(--line)}
+.legend{font-size:14px;font-weight:600;color:var(--dim);margin:2px 0 0}
+.mhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end;margin:30px 0 14px}
+.kicker{display:inline-block;color:#fff;background:#ff5a5f;font:800 13px var(--mono);letter-spacing:.04em;text-transform:uppercase;margin-bottom:12px;padding:4px 14px;border-radius:999px;transform:rotate(-1.5deg)}
+.ov{max-width:62ch;margin:14px 0 0;color:var(--ink);opacity:.85;font-size:clamp(17px,1.5vw,19px)}
+.meter{min-width:220px;text-align:center;font:700 14px var(--mono);color:var(--dim);background:var(--card);border:2.5px solid var(--line);border-radius:var(--rad);padding:14px 18px;box-shadow:var(--shadow)}
+.meter b{display:block;font:700 58px/1 var(--display);color:#22b573}
+.meter .bar{height:12px;background:var(--soft);border-radius:99px;overflow:hidden;margin-top:8px;border:2px solid var(--line)}.meter .bar i{display:block;height:100%;background:linear-gradient(90deg,#ff5a5f,#ffc83d,#22b573,#1c7ed6,#7b3fe4)}
+.cpnote{background:var(--amber);color:#2b2350;font-weight:700;border:2.5px solid var(--line);border-radius:var(--rad);padding:12px 18px;margin:14px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between;box-shadow:var(--shadow)}
+.cpnote .btn{background:#2b2350;color:#fff}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.dom,.health,[class*=pal-].panel{background:var(--pb);color:var(--pi);border-radius:var(--rad);border:2.5px solid var(--line);box-shadow:5px 5px 0 var(--pa)}
+details.dom>summary{list-style:none;cursor:pointer;padding:18px 18px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:start;min-height:44px}
+details.dom>summary::-webkit-details-marker{display:none}
+.dname{display:inline-block;font:800 12.5px var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--po);background:var(--pa);border-radius:999px;padding:3px 12px;margin-bottom:8px}
+.cnt{font:800 13px var(--mono);background:#fff;border:2px solid var(--pa);color:var(--pi);border-radius:999px;padding:4px 11px;white-space:nowrap}
+.cnt.full{background:var(--pa);color:var(--po)}
+.cnt.full::before{content:"★ "}
+.dbody{padding:0 18px 18px}
+.act{display:flex;gap:11px;align-items:flex-start;padding:7px 0;cursor:pointer;font-size:17px;line-height:1.45;font-weight:600}
+.act input{appearance:none;-webkit-appearance:none;width:24px;height:24px;flex:none;margin:1px 0 0;border:2.5px solid var(--pa,var(--phos));border-radius:8px;background:#fff;display:grid;place-items:center;cursor:pointer}
+.act input:checked{background:var(--pa,var(--phos))}
+.act input:checked::after{content:"✓";color:#fff;font:800 15px/1 var(--mono)}
+.act input:checked+span{opacity:.55;text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:var(--pa,var(--phos))}
+.watch{border-top:2.5px dotted var(--pa);margin-top:10px;padding-top:12px}
+.watch p{margin:0 0 10px;font-size:16.5px;font-weight:600}.watch p b{font:800 12.5px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--pa);margin-right:4px}
+.seg{display:inline-flex;border-radius:999px;background:#fff;border:2px solid var(--pa);padding:3px;gap:3px;flex-wrap:wrap}
+.seg button{font:700 14px var(--mono);border:0;background:transparent;color:var(--pi);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--pa);color:var(--po)}
+.health{padding:18px}.health ul,.plain{margin:6px 0 0;padding-left:22px}.health li{margin:6px 0;font-size:16.5px;font-weight:600}
+.notes{margin-top:20px}.notes label{font:800 14px var(--mono);color:var(--ink)}
+.notes textarea{width:100%;min-height:90px;font:600 17px/1.5 var(--mono);border:2.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:var(--rad);padding:14px;margin-top:6px;box-shadow:var(--shadow)}
+.subtabs{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.subtabs button{font:800 15px var(--mono);border:2.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 18px;min-height:44px;cursor:pointer;box-shadow:3px 3px 0 var(--line)}
+.subtabs button[aria-pressed=true]{background:var(--red);color:#fff}
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:start}
+.panel{background:var(--card);border:2.5px solid var(--line);border-radius:var(--rad);padding:20px;box-shadow:var(--shadow)}
+.panel h3{margin-bottom:8px}.cat{font:800 13px var(--mono);letter-spacing:.04em;text-transform:uppercase;margin:16px 0 4px;color:var(--pa,#7b3fe4)}
+.alert{border-color:var(--line);box-shadow:5px 5px 0 var(--red);background:var(--card)}.alert h3{color:var(--red)}.alert li{margin:8px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.target{background:#fff;color:var(--pi,#2b2350);border:2px dashed var(--pa,#7b3fe4);border-radius:16px;padding:9px 14px;margin:12px 0;font-size:16.5px;font-weight:600}
+.target::before{content:"Target";display:block;font:800 12px var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--pa,#7b3fe4);margin-bottom:2px}
+.muted{opacity:.75;font-size:15.5px}
+table{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border:2.5px solid var(--line);border-radius:var(--rad);overflow:hidden;box-shadow:var(--shadow)}th,td{text-align:left;padding:12px 12px;border-bottom:2px dashed var(--soft);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{font:800 13px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:#fff;background:#7b3fe4;border-bottom:2.5px solid var(--line)}
+td b{font-weight:800}
+.tag{display:inline-block;font:800 12px var(--mono);letter-spacing:.03em;text-transform:uppercase;border-radius:999px;padding:2px 10px;margin:0 8px 4px 0;background:var(--pa,var(--card2));color:var(--po,var(--ink));white-space:nowrap}
+.due{white-space:nowrap;font:800 15px var(--mono);color:#e8590c}
+.wform{display:flex;gap:10px;flex-wrap:wrap}.wform input{font:600 17px var(--mono);border:2.5px solid var(--line);background:var(--frame);color:var(--ink);border-radius:999px;padding:10px 16px;min-height:44px;flex:1 1 200px}
+.words{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding:0;list-style:none}
+.words li{background:#ffd6e7;color:#5c1236;font-weight:700;border:2px solid var(--line);border-radius:999px;padding:4px 6px 4px 14px;display:flex;align-items:center;gap:6px}
+.words li:nth-child(4n+2){background:#cfeaff;color:#0b3561}.words li:nth-child(4n+3){background:#fff3b0;color:#4a3500}.words li:nth-child(4n){background:#c9f5d4;color:#0f4a2a}
+.words button{border:0;background:transparent;color:inherit;font-size:18px;width:32px;height:32px;cursor:pointer;border-radius:50%}
+.big{font:700 92px/.9 var(--display);color:var(--pa)}
+.sec{margin:38px 0 14px}
+footer{color:var(--dim);font-size:14px;font-weight:600;line-height:1.6;border-top:0;text-align:center}
+.scroll{overflow-x:auto;padding:0 6px 8px 0}
+@media(max-width:820px){.top,.two{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr)}.mhead{grid-template-columns:minmax(0,1fr)}.agebox{transform:none}}
+@media(max-width:600px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:2px dashed var(--soft)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:calc(6.5em + 12px);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;font:800 11px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--dim);padding-top:3px}.stack td:empty{display:none}.arrow{display:none}.big{font-size:68px}}
+@media(prefers-reduced-motion:no-preference){.mcell,.btn,nav.tabs a{transition:transform .15s ease,box-shadow .15s ease}.mcell .bar i,.meter .bar i{transition:width .45s ease}html{scroll-behavior:smooth}
+ .cnt.full{animation:pop .4s ease}@keyframes pop{0%{transform:scale(.6)}70%{transform:scale(1.15)}100%{transform:scale(1)}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <div class="kick">Toddler brain and development plan · Australian edition</div>
+    <h1>Toddler development plan, 12 to 36 months</h1>
+    <p class="dek">Month-by-month activities across seven areas, milestone checks at 15, 18, 24, 30 and 36 months, and the Australian health schedule. Pick a few activities that fit your day and repeat what your child loves.</p>
+    <ul class="keyrow" id="keyrow" aria-label="Colour key for the seven areas"></ul>
+   </div>
+   <div class="agebox">
+    <label for="dob">Your child's date of birth (optional)</label>
+    <div class="row"><input type="date" id="dob" aria-label="Date of birth"><span><label for="wks">Weeks early</label> <input type="number" id="wks" min="0" max="20" value="0"></span></div>
+    <div id="ageOut">Add a date of birth to see their current and corrected age.</div>
+   </div>
+  </div>
+  <nav class="tabs" aria-label="Sections">
+   <a href="#months">Month by month</a><a href="#checks">Milestone checks</a><a href="#foundations">Foundations</a><a href="#health">Health schedule</a><a href="#act-early">Act early</a><a href="#words">Word log</a><a href="#guide">How to use</a>
+  </nav>
+ </div>
+</header>
+
+<main class="band"><div class="wrap">
+
+<section class="view" id="v-months">
+ <div class="ruler-wrap">
+  <button class="arrow" id="prev" aria-label="Previous month">‹</button>
+  <div class="ruler" id="ruler" role="group" aria-label="Months 13 to 36"></div>
+  <button class="arrow" id="next" aria-label="Next month">›</button>
+ </div>
+ <p class="legend">Each bar fills as you tick activities. ✓ marks a milestone checkpoint month. A yellow ring shows your child's age now.</p>
+ <div id="month"></div>
+</section>
+
+<section class="view" id="v-checks">
+ <h2>Milestone checklists</h2>
+ <p class="ov">What most children (about 75%) do by each age, from the CDC 'Learn the Signs. Act Early.' checklists (2022), the same ones used in the NSW Blue Book. Tick what you've seen and bring it to your child health check or GP. Use corrected age if your child was born more than 3 weeks early.</p>
+ <div class="subtabs" id="ckTabs"></div>
+ <div id="ck"></div>
+</section>
+
+<section class="view" id="v-foundations">
+ <h2>The foundations, every month</h2>
+ <p class="ov">These matter more than any single activity. They follow Australian guidelines.</p>
+ <div class="cards" id="fnd" style="margin-top:16px"></div>
+</section>
+
+<section class="view" id="v-health">
+ <h2>Health schedule, 12 to 48 months</h2>
+ <p class="ov">Vaccines follow the National Immunisation Program schedule current from October 2026 (free for children eligible for Medicare). Child health check ages vary a little by state, so check your child's health record book. Vaccine schedules change, so confirm with your immunisation provider.</p>
+ <p class="muted" id="dueNote"></p>
+ <div class="scroll"><table class="stack" id="hs"><thead><tr><th>Age</th><th>What</th><th>Due</th><th>Done</th></tr></thead><tbody></tbody></table></div>
+ <div class="panel" style="margin-top:18px"><h3>Every day, every month</h3><p style="margin:0">Water as the main drink, up to 500 mL of cow's milk, no whole nuts (RCH advises under 5), 11–14 hours sleep (1–2 years) or 10–13 hours (3–5 years), at least 180 minutes of play, and supervision within arm's reach near water. Car seat: rear-facing for as long as your child fits it; harnessed seat until at least 4 years.</p></div>
+</section>
+
+<section class="view" id="v-act-early">
+ <h2>Act early: signs to raise promptly</h2>
+ <p class="ov">Most late starters catch up, but some don't, and early help works best. Raise any of these with your child health nurse or GP. A speech pathologist can be seen without a referral. Any speech concern should include a hearing test. 'By' an age means the skill is still absent at that age.</p>
+ <div class="cards" id="ae" style="margin-top:16px"></div>
+ <div class="panel" style="margin-top:18px"><h3>Who to call</h3>
+  <ul class="plain"><li><b>Emergency:</b> 000</li><li><b>healthdirect:</b> 24/7 nurse advice</li><li><b>Pregnancy, Birth and Baby:</b> maternal child health nurses, 7am to midnight</li><li><b>Poisons Information Centre:</b> 24/7</li><li><b>Your child and family health (MCH) nurse:</b> your local centre</li><li><b>Speech pathologist:</b> no referral needed</li></ul>
+  <p class="muted">The phone numbers for these services are on the 'Who to call' page of your printed plan (page 37).</p>
+ </div>
+</section>
+
+<section class="view" id="v-words">
+ <h2>Word log</h2>
+ <p class="ov">Add each new word or phrase as you hear it. Bilingual family? Count words across all languages together. Bring the log to checkups.</p>
+ <div class="two" style="margin-top:16px">
+  <div class="panel">
+   <form class="wform" id="wf"><input id="wIn" placeholder="A new word or phrase, like ball or more milk" aria-label="New word or phrase" autocomplete="off"><button class="btn">Add</button></form>
+   <ul class="words" id="wl"></ul>
+   <p class="muted" id="wEmpty">No words yet.</p>
+  </div>
+  <div class="panel pal-mot">
+   <div class="big" id="wCount">0</div><div><b>words</b> · <span id="pCount">0</span> phrases of 2+ words</div>
+   <p class="cat" style="margin-top:14px">Language markers in this plan</p>
+   <ul class="plain"><li>About 12 months: 'mama/dada' or a special name</li><li>15 months: 1–2 other words</li><li>18 months: 3 or more</li><li>2 years: 2-word phrases (Australian services use about 50 words plus 2-word phrases as the marker for seeking help)</li><li>30 months: about 50 words</li></ul>
+   <p class="muted">The normal range is wide. Back-and-forth talk matters more than word counts.</p>
+  </div>
+ </div>
+</section>
+
+<section class="view" id="v-guide">
+ <h2>How to use this plan</h2>
+ <p class="ov">Each month has a short overview, three activities for each of seven areas, one watch-for skill per area, and a health and daily life box. You don't need to do everything. Pick a few activities that fit your day, and repeat what your child loves. Repetition is how toddlers learn.</p>
+ <div class="two" style="margin-top:16px">
+  <div class="panel"><h3>Key principles</h3><ul class="plain" id="prin"></ul></div>
+  <div class="panel"><h3>Tracking: about 15 minutes a month</h3><p class="muted" style="margin-top:0">The aim is to notice and enjoy, not to grade.</p><div id="track"></div></div>
+ </div>
+ <h3 class="sec">The seven areas</h3>
+ <div class="cards" id="doms"></div>
+ <h3 class="sec">Integration activities</h3>
+ <p class="muted" style="margin-top:0">These everyday activities build several areas at once. If you only have energy for a few things, do these.</p>
+ <div class="scroll"><table class="stack" id="integ"><thead><tr><th>Activity</th><th>What it builds</th></tr></thead><tbody></tbody></table></div>
+ <h3 class="sec">What changed from the 8-week to 12-month plans</h3>
+ <p class="muted" style="margin-top:0">A few numbers in the earlier plans went beyond current evidence. This edition keeps the spirit and corrects the targets.</p>
+ <div class="scroll"><table class="stack" id="chg"><thead><tr><th>Earlier plan</th><th>This plan</th><th>Why</th></tr></thead><tbody></tbody></table></div>
+ <h3 class="sec">Sources</h3>
+ <ol class="plain muted" id="src"></ol>
+ <p class="muted">Milestone items are from CDC's 'Learn the Signs. Act Early.' materials, lightly adapted to Australian spelling. Schedules were checked in November 2026.</p>
+</section>
+
+</div></main>
+<footer class="band"><div class="wrap">This is general educational guidance. It does not replace care from your GP, paediatrician or child and family health nurse. In an emergency call 000. <span id="sync"></span></div></footer>
+
+<script>
+{
+const D={sen:["Sensory","Sensory Processing","Touch, sound, taste, smell, movement and body sense. Toddlers learn by handling real things and moving through real spaces."],
+mot:["Motor","Motor Development","Gross motor (walking, running, climbing, jumping) and fine motor (stacking, scribbling, twisting lids, threading)."],
+lan:["Language","Language & Communication","Understanding, gestures, words, then sentences and conversation. Back-and-forth talk matters more than word counts."],
+thi:["Thinking","Cognitive Development","Cause and effect, problem solving, imitation, pretend play, sorting, early concepts (colour, size, number)."],
+soc:["Social-emotional","Social-Emotional Development","Attachment, feelings, empathy, playing alongside and then with other children."],
+att:["Attention & self-control","Attention & Executive Function","Joint attention, waiting, stopping and starting, following routines and instructions. These are the building blocks of self-control."],
+sel:["Self-care","Self-Care & Daily Living","New for toddlers: eating, drinking from a cup, dressing, washing, teeth, sleep routines and toilet learning. Children practise independence here every day."]};
+const K=Object.keys(D);
+// [month, age, theme, overview, {area:[heading,[3 activities],watch-for]}, [health and daily life]]
+const M=[
+[13,"1 yr 1 mo","Cruising towards walking","Most children are pulling up and cruising. First independent steps can come any time from about 8 to 18 months. Understanding of words races ahead of speaking.",{
+sen:["Exploring with hands and feet",["Barefoot time on grass, sand and floorboards (supervised)","Messy food play on the highchair tray: yoghurt, mashed pumpkin","Shallow water play: pour, splash, scoop. Stay within arm's reach and empty it afterwards"],"Explores new textures, though may be cautious at first"],
+mot:["Balance and weight-shifting",["Set up 'cruising stations': sturdy furniture a short step apart","Walk with a sturdy, weighted push-toy (not a baby walker)","Drop large balls or pegs into a container"],"Cruises along furniture. May stand alone briefly or take first steps"],
+lan:["Understanding ahead of speaking",["Name whatever your child looks at or points to, then pause and wait","Point-and-name board books with one picture per page","Action songs (e.g., Open Shut Them). Pause before the action so they can do it"],"Waves bye-bye, says 'mama/dada' or a special name, understands 'no'"],
+thi:["Object permanence and cause-effect",["Hide a toy under one of two cups while they watch, then let them find it","Pop-up and ball-drop toys","Put-in/take-out box of safe household items (wooden spoon, cup, lid)"],"Finds things hidden while they watch. Puts things in containers"],
+soc:["Secure base and separation",["Short, predictable goodbyes: same words, a wave, then go","Peekaboo and 'Round and round the garden'","Name feelings as they happen: 'You're cross, the tower fell'"],"Protests at separation and prefers familiar people (healthy attachment)"],
+att:["Shared attention",["5 minutes of play following their lead: comment rather than direct","'Look!' games: point, wait for them to look, then name it","Turn off background TV during play"],"Looks where you point and checks your face to share interest"],
+sel:["Self-feeding and cups",["Offer an open cup or straw cup at meals and start phasing out bottles","Finger foods in pea-sized pieces at family meals","Let them push an arm through a sleeve when dressing"],"Feeds self with fingers. Drinks from an open cup with help"]},
+["12-month vaccines if not yet given: MMR, meningococcal ACWY, pneumococcal (Prevenar 20). Also meningococcal B for Aboriginal and Torres Strait Islander children.","12-month child health check (Blue Book or your state's record).","If not breastfeeding: cow's milk in a cup, up to 500 mL a day. Water is the main drink.","Drowning is the leading cause of death in 1–3-year-olds. Keep the pool gate shut, empty buckets and baths, and stay within arm's reach near water."]],
+[14,"1 yr 2 mo","Little explorer on the move","Some children are walking and others are still cruising. Both are normal at this age. Toddlers begin using objects 'the right way' (cup to mouth, brush to hair), an early sign of symbolic thinking.",{
+sen:["Movement and body sense",["Gentle swinging, rocking and knee-bouncing to songs","Treasure basket of natural items too big to swallow (pinecone, orange, wooden spoon)","Squish and poke taste-safe homemade dough (supervised)"],"Enjoys movement play and shows clear likes and dislikes"],
+mot:["First independent steps",["Kneel a short distance away with arms out to encourage steps","Walk holding one hand on different surfaces","Stack two large blocks, then knock them down together"],"Takes a few steps alone, or still cruising (both normal now)"],
+lan:["Gesture plus word",["Answer their point by naming and expanding: 'Dog! A big dog!'","Hold up two choices: 'Banana or apple?' Then wait for a point or a word","Use one word in many ways: roll the ball, big ball, ball gone"],"Points to ask for things. Looks at familiar objects when you name them"],
+thi:["Functional play",["Real-object play: cup, brush, phone. Show once, then hand it over","Shape sorter with only the circle hole open","Nesting cups: in, out, stack"],"Uses everyday objects the right way"],
+soc:["Sharing interest",["Respond warmly when they bring something to show you","Playgroup or library rhyme time to watch other children","Comfort after bumps and name what happened"],"Shows you objects they like. Hugs and shows affection"],
+att:["Longer play bouts",["Offer fewer toys at once and rotate 6–8 toys","Let them repeat a favourite action many times without interrupting","A tidy-up or transition song used the same way each time"],"Stays with one toy for a short while before moving on"],
+sel:["Joining in with care",["Hand them a damp washer to 'wash' their face and hands","Spoon practice with thick foods (porridge, yoghurt). Expect mess","Consistent bedtime routine: bath, book, song, bed"],"Holds out arms and legs for dressing and has a go with a spoon"]},
+["Sleep: 11–14 hours in 24 hours, including naps.","Teeth: brush twice daily with a soft brush and water only. Toothpaste starts at 18 months.","Choking: quarter grapes and cherry tomatoes, grate hard raw fruit and veg, and no whole nuts (RCH advises under 5)."]],
+[15,"1 yr 3 mo","15-month milestone check","A good moment to complete the 15-month checklist. These are skills about 3 in 4 children have by this age, so they're a guide rather than a test. 'Not yet' on one item is a reason to talk with your nurse or GP, not a reason to panic.",{
+sen:["Food and texture variety",["Offer a new texture alongside a familiar food. It can take many tries","Outdoor touch walk: bark, leaves, water, sand","Simple instruments: drum, shakers, xylophone"],"Accepts a range of textures. Wary of new foods (normal)"],
+mot:["Walking and pincer skills",["Walk to a destination together ('Let's walk to the letterbox')","Chunky crayon scribbling on big paper taped to the table","Pull-along toy on a short string (supervised)"],"Takes a few steps on their own. Uses fingers to feed themselves"],
+lan:["First words",["Expand single words: child says 'ba', you say 'Ball! Throw the ball!'","Pause in familiar songs so they can fill in a word or action","Give directions with a gesture: 'Give me the cup' with your hand out"],"Tries 1–2 words besides mama/dada. Follows directions with gesture plus words"],
+thi:["Using things purposefully",["Stack two small blocks","Lift-the-flap books","Toy inside a clear box with an easy lid"],"Stacks two small objects and tries to use things the right way"],
+soc:["Copying others",["Play alongside other children at playgroup or the park","Pretend with a soft toy: give teddy a cuddle","Clap and cheer together for small wins"],"Copies other children, claps when excited, hugs a toy"],
+att:["Waiting a moment",["Roll a ball back and forth: 'my turn, your turn'","'Ready... set... GO!' pauses before a fun action","Put one toy away (with help) before getting the next"],"Can wait a moment for the 'go!' signal"],
+sel:["Eating independently",["Family meals with the same food, texture-adapted","Let them pull off their own socks and hat","Wash hands together before meals"],"Finger-feeds most of a meal"]},
+["Complete the 15-month milestone checklist.","Any 'Not yet', or any skill lost? Talk to your child health nurse or GP now. Don't wait for the next check.","Car seat: keep rear-facing for as long as your child fits the seat (the legal minimum is 6 months)."]],
+[16,"1 yr 4 mo","Walker and climber","Walking is getting steadier and climbing begins, so this is prime time for injury prevention. Vocabulary often grows slowly at first. A faster burst commonly comes later in the second year.",{
+sen:["Body awareness",["Crawl through tunnels, boxes and under tables","Bubbles to chase and pop","Sand or rice tray with scoops and cups (supervised)"],"Enjoys rough-and-tumble and movement play"],
+mot:["Climbing and carrying",["Safe climbing: couch cushions on the floor, a low step","Carry a bag of blocks to a box","Post large lids through a slot cut in a box"],"Walks with better balance and climbs onto low furniture"],
+lan:["Building vocabulary",["Short-sentence narration in routines: 'Socks on. Shoes on. Out we go!'","Re-read the same favourite book. Repetition builds words","Name body parts at bath time"],"Understands many words and simple questions ('Where are your shoes?')"],
+thi:["Means-end thinking",["Pull a string or cloth to get a toy that's out of reach","Two-step pretend: stir a pot, then 'feed' you","Knob inset puzzles (1–3 pieces)"],"Uses a string or cloth to get a toy and tries simple puzzles"],
+soc:["Big feelings begin",["Name the feeling and stay close: 'You wanted it. Waiting is hard'","Offer two acceptable choices to sidestep power struggles","Model gentle touch with pets and babies"],"More frustration and more 'no!' (normal)"],
+att:["Predictable routines",["Photo routine strip for bedtime: bath, book, bed","Hide one toy in the room and find it together","'Stop and go' music game: freeze when the music stops"],"Anticipates the next step in familiar routines"],
+sel:["Helping",["Put dirty clothes in the basket","Wipe the table with a cloth after meals","Small amounts of water in an open cup"],"Wants to help with simple jobs"]},
+["Active play: at least 180 minutes a day. No more than 1 hour at a time in a pram, car seat or highchair.","Home safety walk-through: anchor furniture, lock away medicines, and keep button batteries out of reach. Keep the Poisons Information Centre number handy (see Who to call)."]],
+[17,"1 yr 5 mo","Independence and 'no!'","Toddlers want to 'do it myself' and will test limits. That's a sign of a growing sense of self, not naughtiness. Many move from two naps to one somewhere between about 12 and 18 months.",{
+sen:["Taste and smell",["Smell game with herbs, oranges, vanilla","Help wash vegetables in a bowl of water","Hand and foot painting with washable paint"],"Interested in new sensations. May refuse some textures"],
+mot:["Steady walking, early running",["Walk up a gentle slope or ramp","Kick a large soft ball while holding your hand","Stack rings on a peg"],"Walks steadily and may 'run' in a stiff, hurried way"],
+lan:["Vocabulary growth",["Say the word they're reaching for, without asking them to repeat it","'Where's Nanna?' games with family photos","Animal and vehicle sounds (moo, brrm) as easy first words"],"A few words plus lots of gestures and sounds"],
+thi:["Simple pretend",["Tea party with teddy","Treasure hunt: toys hidden in a sandpit or box","Sort balls into one bucket and blocks into another (you lead)"],"Simple pretend, such as feeding a doll"],
+soc:["Limits with warmth",["A few clear rules: 'Gentle hands', 'Feet on the floor'","Specific praise: 'You put your cup on the table!'","Books about faces and feelings"],"Tests limits and watches your reaction"],
+att:["Making choices",["Offer two choices several times a day","A 1-minute warning before transitions","Match pairs of socks together"],"Makes simple choices by pointing or saying"],
+sel:["Dressing and sleep",["Practise taking off shoes, hat and socks","Offer a spoon at every meal","Keep the same wake-up time, even after a rough night"],"Helps more with dressing. May be moving to one nap"]},
+["Next month: 18-month vaccines and child health check. Book now.","Start completing the 18-month checklist and the Word Log so you can bring them along."]],
+[18,"1 yr 6 mo","18-month check and vaccines","Big checkpoint: child health check, 18-month vaccines and, in many services, a social-communication (autism) screen. Complete the 18-month checklist beforehand and bring your Word Log and a short video of your child playing.",{
+sen:["Calming and regulation",["Make a calm kit: soft toy, favourite book, cuddle spot","Outdoor play in different weather, dressed for it","Dry pasta sensory bin with cups (supervised)"],"Uses a comfort object or you to calm down"],
+mot:["Walking and scribbling",["Walking without holding hands in safe open spaces","Scribble with chunky crayons","Practise climbing on and off the couch safely"],"Walks without holding on, scribbles, climbs on and off a chair"],
+lan:["Words and 1-step directions",["1-step directions without a gesture: 'Get your shoes'","Look at books together and let them point","Update the Word Log"],"Tries 3+ words besides mama/dada. Follows 1-step directions without gestures"],
+thi:["Imitation",["Child-sized broom or cloth to copy chores","Push cars along a masking-tape 'road'","Stack 3–4 blocks"],"Copies you doing chores. Plays with toys in simple ways (pushes a car)"],
+soc:["Pointing to share",["When they point to show you something, respond with excitement and words","Explore a new place and let them wander off and come back","Model empathy: 'Teddy's sad, let's give him a cuddle'"],"Points to show you something. Moves away but checks you're close"],
+att:["Looking at books together",["Look at a few pages together and let them turn them","Simple 2-piece puzzles","'Wait...' then the fun bit (bubbles!)"],"Looks at a few pages of a book with you"],
+sel:["Self-care skills",["Hands out to be washed. Make it a song","Open cup at every meal","Spoon attempts every meal"],"Puts hands out to wash, drinks from an open cup, tries a spoon, helps dress"]},
+["18-month vaccines: diphtheria, tetanus, whooping cough (DTPa), Hib, and measles-mumps-rubella-chickenpox (MMRV). Hepatitis A for Aboriginal and Torres Strait Islander children in WA, NT, SA and Qld.","18-month child health check: growth, development, social communication, and a hearing risk check (Vic).","Teeth: from now, brush twice daily with a pea-sized amount of low-fluoride children's toothpaste. Spit, don't rinse.","Act early if your child is not walking, not pointing to show things, not saying single words, or losing skills."]],
+[19,"1 yr 7 mo","Word spurt warming up","Many toddlers start learning new words faster now, though timing varies widely. Running, climbing and throwing improve.",{
+sen:["Sound and rhythm",["Dance to fast and slow music, then freeze","Sound hunt on a walk: birds, trucks, dogs","Pots-and-pans band"],"Reacts to familiar songs and sounds and may join in"],
+mot:["Stairs and ball play",["Stairs holding your hand and the rail","Throw a soft ball into a washing basket","Tear paper and scrunch it into balls"],"Walks up stairs with help. Throws a ball, not yet aimed"],
+lan:["Naming",["Point and ask 'What's that?' Wait about 5 seconds, then name it if needed","Describe what you're both doing as you go","Head, Shoulders, Knees and Toes"],"New words appear more often. Points to some body parts"],
+thi:["Matching and sorting",["Match pairs of identical objects or pictures","Shape sorter with 2–3 shapes","Hide a toy under one of three cups"],"Matches identical things and solves simple sorters"],
+soc:["Parallel play",["Park or playgroup: play side by side","Practise 'my turn / your turn' with you before peers","Hand a tissue to someone who is sad"],"Plays near other children and watches them"],
+att:["Persistence",["Offer 'just right' challenges: hard but doable","Praise effort: 'You kept trying!'","Count to 10 in your head before helping"],"Keeps trying a little longer before asking for help"],
+sel:["Mealtimes",["You decide what and when to serve. They decide how much to eat","Water as the main drink","Wipe their own face with a cloth after meals"],"Eats more independently. Appetite varies day to day (normal)"]},
+["Milk: up to 500 mL of cow's milk a day (Australian guidance for ages 1–5). Too much can cause iron-deficiency anaemia.","Sun protection when UV is 3 or above: hat, shade, clothing and sunscreen."]],
+[20,"1 yr 8 mo","Two words together (emerging)","Some toddlers begin combining two words between about 18 and 24 months. Pretend play gets more creative.",{
+sen:["Touch discrimination",["Feely bag: guess familiar objects by touch","Warm and cool: a cool cup and a warm towel (safe temperatures)","Squeeze water from sponges"],"Explores carefully and may use words like 'soft' or 'wet'"],
+mot:["Running and fine control",["Chasing games outdoors","Build towers of 4 or more blocks","Turn board-book pages"],"Runs and stacks several blocks"],
+lan:["Modelling two words",["Model 2-word phrases: 'More water', 'Daddy's car', 'Big truck'","Repeat their word and add one: 'Car' becomes 'Red car!'","Ask 'Where's the duck?' in books"],"Points to pictures when asked. May start 2-word phrases"],
+thi:["Pretend sequences",["Teddy routines: feed, bath, bed","Toy kitchen with real unbreakable utensils","3-piece knob puzzles"],"Links two pretend actions together"],
+soc:["Early empathy",["Name other people's feelings in books and in real life","Model saying sorry and helping fix things","Give them a small 'job' at playgroup (handing out cups)"],"Notices when someone is upset"],
+att:["Following instructions in play",["One-action 'Simon says'","Clean-up song with one job: 'Blocks in the box'","1-minute sand timer to wait for a turn"],"Follows familiar 1-step instructions"],
+sel:["Teeth and undressing",["Let them have a go brushing, then you finish properly","Shoes off and into the basket at the door","Pull pants down and up with help"],"Cooperates with brushing and helps with undressing"]},
+["Flu vaccine: free every year from 6 months to under 5 years. Book before winter.","Kitchen safety: keep hot drinks out of reach and turn pot handles in."]],
+[21,"1 yr 9 mo","Understanding takes off","Understanding grows quickly. Your child may follow many familiar instructions and point to lots of named pictures.",{
+sen:["Messy play",["Shaving foam or finger paint on a tray (supervised, wash hands after)","Mud kitchen or sandpit","Kitchen helper: tear lettuce, stir a bowl"],"Tolerates messy hands more, or prefers tools (both fine)"],
+mot:["Coordination",["Kick a ball forward","Ride-on toy pushed with feet","Chunky pegboard or pop beads"],"Kicks a ball and scoots a ride-on toy"],
+lan:["Action words",["Use action words in play: jump, push, roll, wash","Photo book of family and daily routines to talk about","Narrate pretend play: 'Teddy's sleeping. Shh!'"],"More words, including some action words"],
+thi:["Categories",["Sort laundry: socks and shirts","Sort animals and vehicles into two boxes","Find things that match a colour (matching only, no drilling of names)"],"Groups similar things together"],
+soc:["Social play",["Ball games with another child, with adult help","Hello and goodbye routines with neighbours","Talk about a tantrum afterwards, once everyone is calm"],"Interested in other children. Grabbing toys is normal"],
+att:["Self-control games",["'Ready, steady... GO!' races","Stop/go with red and green cards","Wait for a snack while you count to 5 together"],"Waits very briefly with support"],
+sel:["Washing and choosing",["Handwashing routine with a step stool","Choose between two outfits","Pack toys into picture-labelled boxes"],"Wants to do things 'myself'"]},
+["Toilet-readiness signs can appear anywhere from 18 months to 3 years. No rush.","Driveway safety: hold hands, keep a gate shut, and walk around the car before reversing."]],
+[22,"1 yr 10 mo","Little pretender","Pretend play and two-word phrases are growing. Tantrums peak for many children in the second and third years. They're a normal part of learning to regulate.",{
+sen:["Calming 'heavy work'",["Carry a small shopping bag or push the laundry basket","Blanket 'burrito' cuddle, if they enjoy it","Quiet corner with cushions"],"Calms with familiar strategies and your help"],
+mot:["Hands at work",["Copy your scribble with chunky crayons","Unscrew big lids (supervised)","Playdough: roll, squash, poke"],"Holds a crayon in their fist and makes strokes"],
+lan:["Questions and answers",["Open questions where any answer counts: 'What's teddy doing?'","Book talk: pause, let them name it, praise, add a word","Songs with fill-in words"],"Combines two words more often ('more milk', 'mummy go')"],
+thi:["Problem solving",["Containers with screw lids and a toy inside","Block towers and bridges","Sink-or-float water play"],"Tries different ways to solve a problem"],
+soc:["Emotion coaching",["During a tantrum: stay calm, stay close, keep them safe. Talk afterwards","Name your own feelings: 'I'm frustrated, I'll take a breath'","Books about feelings"],"Tantrums are common. Recovers with your help"],
+att:["Predictable days",["Picture schedule for the day","Bring a transition object (a toy from home in the car)","'First shoes, then park'"],"Copes better with changes when warned"],
+sel:["Mealtime skills",["Child fork for soft foods","Help set the table: place the spoons","Pour from a small jug (outside, water)"],"Uses a spoon with less spilling"]},
+["Bedtime battles? Keep the routine consistent. Total sleep should still be 11–14 hours.","'Lift the lip' once a month and look for white or brown spots near the gums (early decay)."]],
+[23,"1 yr 11 mo","Getting ready for two","Your child may be running confidently, combining words and enjoying pretend play. Book the 2-year check and start the 2-year checklist.",{
+sen:["Outdoor exploration",["Nature collection: leaves, sticks, rocks (watch for mouthing)","Barefoot on grass and sand","Smell flowers and herbs in the garden"],"Comfortable exploring outdoors"],
+mot:["Gross motor confidence",["Playground: low slide, steps, climbing frames","Jump off the bottom step holding both hands","Throw a ball to you"],"Runs well and climbs playground equipment"],
+lan:["Word combinations",["Expand their phrases: 'Car go' becomes 'The car is going fast!'","'I wonder...' comments to invite talk","Record a 1-minute video of your child talking and playing"],"Lots of single words and some 2-word phrases"],
+thi:["Early concepts",["Big and little sorting","In/on/under games with teddy","'What's missing?' with 2 objects"],"Understands simple position words (in, on)"],
+soc:["Sharing with support",["Turn-taking with a timer","Praise kind acts out loud","Play dates with one other child"],"Possessive ('mine!'), which is normal"],
+att:["Memory and routines",["Practise familiar 2-step routines with help (not expected yet)","Talk about what you did this morning","Short tidy-up challenges"],"Remembers where favourite things are kept"],
+sel:["Dressing",["Take off an unzipped jacket","Push feet into shoes while you fasten","Wash and dry hands with help"],"Takes off some clothing"]},
+["Book the 2-year child health check.","Bring your Word Log, the 2-year checklist and a short video."]],
+[24,"2 years","2-year check","Second big checkpoint. The key language marker used by Australian services: by 2, most children say about 50 words and put 2 or more words together. If not, see your GP, child health nurse or a speech pathologist early rather than waiting to see.",{
+sen:["Sensory integration",["Obstacle course: crawl, climb, step over","Messy art with different tools","Music and movement with scarves"],"Adjusts movements to uneven ground and new surfaces"],
+mot:["Running and kicking",["Kick a ball to you","Walk up a few stairs","Spoon practice every meal"],"Kicks a ball, runs, walks up a few stairs, eats with a spoon"],
+lan:["Two-word sentences",["'Where's the bear?' in books","Body-part games","Gesture games: blow kisses, nod 'yes'"],"2-word phrases, points to 2 body parts and to book pictures, uses more gestures"],
+thi:["Two-handed problem solving",["Hold a container with one hand and open the lid with the other","Toys with switches, knobs and buttons","Toy food on toy plates"],"Uses two hands for different jobs and plays with 2 toys together"],
+soc:["Empathy and checking in",["Name other people's feelings","In new situations, let them look to your face","Model calm"],"Notices when others are hurt or upset. Looks at your face to see how to react"],
+att:["Following directions",["1-step instructions in routines","Ball-rolling turns with 2–3 people","Small jobs: put 3 blocks in the box"],"Follows 1-step instructions. Attention varies with interest"],
+sel:["Independence",["Spoon and fork at meals","Toilet prep: potty books, watching family","Put on their own hat"],"Eats with a spoon and may show toilet-readiness signs"]},
+["2-year child health check (all states): growth, development, teeth, hearing and vision concerns.","Growth charts switch from WHO (0–2 years) to CDC (2–18 years). A small change in percentile is expected.","From 2: no more than 1 hour a day of sedentary screen time. Reduced-fat milk is now suitable.","Social-communication (autism) screen if offered, e.g., SACS-R in Victoria. M-CHAT-R/F is also widely used."]],
+[25,"2 yr 1 mo","Little sentences","The third year brings rapid language growth, from two-word phrases towards short sentences. Toilet learning may begin when readiness signs appear.",{
+sen:["Taste and food exploration",["Choose and wash fruit and veg together at the shops","Taste test: sweet, sour, salty. Talk about each","Texture collage: fabric scraps, cotton balls"],"Clear food preferences. Fussy eating is common at this age"],
+mot:["Jumping",["Jump with two feet while holding your hands","Animal walks: bear, frog, crab","Tear-and-stick paper collage"],"Tries to jump with both feet"],
+lan:["Grammar emerging",["Recast errors gently: 'Me go' becomes 'Yes, you're going!'","Talk about what's happening in pictures, not just names","Nursery rhymes and longer songs"],"Uses 2–3-word phrases more often"],
+thi:["Pretend with substitutes",["Use a block as a phone, a box as a car","Puppets talking to each other","3–4 piece puzzles"],"Uses one object to stand for another"],
+soc:["Friendship beginnings",["Regular play with the same friend","Role-play a greeting: 'Hi! Want to play?'","Celebrate helping"],"Plays beside other children and briefly with them"],
+att:["Calming tools",["'Smell the flower, blow the candle' breaths","Feelings faces chart","Count to 5 together when waiting"],"Starts using simple calming strategies with help"],
+sel:["Toilet learning",["Watch for readiness: dry for 2+ hours, tells you about wee or poo, interested in the toilet","Potty sits of 2–3 minutes after meals, with no pressure","Practise pulling pants up and down"],"Shows some readiness signs, or not yet (fine)"]},
+["Toilet training usually starts between 2 and 3 years. If there's no progress after about 4 weeks, pause and try again later.","Most 2-year-olds still nap. Total sleep is 11–14 hours."]],
+[26,"2 yr 2 mo","Curious questioner","'What's that?' questions appear. Your child may use 'me' and 'mine' and want to do everything themselves.",{
+sen:["Sound and music",["Make shakers: rice in a sealed bottle","Loud/quiet and high/low listening games","Clap a rhythm for them to copy"],"Copies simple rhythms"],
+mot:["Balance",["Walk along a line of tape on the floor","Tiptoe and stomp games","Thread large beads or pasta tubes onto a thick cord"],"Walks on tiptoe or along a line briefly"],
+lan:["Questions",["Answer 'What's that?' with a name plus a fact: 'A koala. It sleeps in trees'","Ask 'what' and 'where' questions in books","Use 'I', 'me' and 'you' naturally in your own talk"],"Asks 'What's that?' and uses more words each week"],
+thi:["Colour and size",["Sort by colour into bowls (no drilling)","Nest from big to small","Counting songs (Five Little Ducks)"],"Sorts by colour or size with help"],
+soc:["Autonomy",["Offer limited choices all day","Real jobs: feed the pet, water the plants","Praise trying, not just succeeding"],"Insists on doing things themselves"],
+att:["Planning play",["'What will you build?' before starting","An obstacle course they help design","Finish one activity before the next (with support)"],"Stays longer with activities they've chosen"],
+sel:["Undressing",["Take off loose pants, shoes, an open jacket","Choose clothes from two options","Put rubbish in the bin"],"Takes some clothes off by themselves"]},
+["Fussy eating: keep offering a variety without pressure or bribes.","Water safety: stay within arm's reach near any water, including baths, pools, dams and buckets."]],
+[27,"2 yr 3 mo","Story builder","Short sentences and early storytelling. Two-step instructions start to make sense, and most children manage them by about 30 months.",{
+sen:["Exploring temperature",["Frozen toys in ice to melt with warm water (supervised)","Playdough with tools","Nature scavenger hunt by colour"],"Describes some sensations ('cold', 'sticky')"],
+mot:["Ball skills",["Throw a ball overhand at a target","Catch a big ball against the chest","Kick a ball while moving"],"Throws overhand and tries to catch"],
+lan:["Three-word sentences",["Talk about the past: 'Remember the duck we saw?'","Wordless picture books: make up the story together","Expand: 'Doggie run' becomes 'The doggie is running to the ball'"],"Some 3-word sentences. Uses 'I' and 'me'"],
+thi:["Two-step instructions",["Two related steps: 'Pick up the ball and give it to me'","Cooking: wash it, then put it in the bowl","Memory game with 3 face-up pairs, then hide them"],"Follows some 2-step instructions"],
+soc:["Cooperation",["Build together, taking turns to add blocks","Pretend shop, with you as the customer","Coach peer conflicts: 'Ask for a turn'"],"Plays simple games with another child briefly"],
+att:["Impulse-control games",["Musical statues","'Slow... fast' movement game","Sand-timer turns"],"Stops an action when asked, sometimes"],
+sel:["Self-care routines",["Teeth: they brush first, you finish","Hang their bag on a hook","Wash hands independently with reminders"],"Does parts of self-care routines"]},
+["Keep the yearly flu vaccine up to date.","Hold hands near roads and car parks. Never leave a child alone in a car."]],
+[28,"2 yr 4 mo","Problem-solver (and escape artist)","Children start climbing on stools to reach things and turning doorknobs and lids. That's great problem solving, and a reason to re-check home safety.",{
+sen:["Body awareness",["Animal yoga poses","Wheelbarrow walks (hold at the hips)","Stomp on bubble wrap"],"Seeks active physical play"],
+mot:["Twisting and turning",["Screw and unscrew container lids","Turn pages one at a time","Jump forward with two feet"],"Twists lids and doorknobs"],
+lan:["Naming and describing",["Point and ask 'What is this?'","Describing words: big, wet, soft, fast","Puppet conversations"],"Names things in a book when you point and ask"],
+thi:["Problem solving",["A step stool to reach a toy on a shelf, with you supervising","4–6 piece puzzles","'Which one is red?' with crayons"],"Simple problem solving. May know at least one colour"],
+soc:["'Look at me!'",["Respond to 'Look at me!' moments with genuine interest","Simple chores with specific praise","Clean-up routine ('It's clean-up time' song)"],"Says 'Look at me!' and follows simple routines when told"],
+att:["Independent play",["Set out an 'invitation to play' (cars and a ramp) and step back","Count the blocks in a tower together","Short 'finish the job' tasks"],"Plays independently for longer"],
+sel:["Toileting progress",["Celebrate successes calmly. Accidents are normal","Step stool and toilet-seat insert","Practise pulling pants up"],"Uses the potty or toilet sometimes"]},
+["Home safety re-check: child-resistant locks, medicines and cleaning products up high, window locks, furniture anchored, button batteries secured.","Poisons Information Centre is open 24/7 (see Who to call). Emergency: 000."]],
+[29,"2 yr 5 mo","Chatterbox in training","Speech becomes clearer. Roughly half of what a 2-year-old says is understood by unfamiliar listeners, rising to about three-quarters by 3.",{
+sen:["Visual discrimination",["Spot the difference between two objects","I spy with colours","Shadow play with a torch"],"Notices small differences"],
+mot:["Drawing",["Copy your up-and-down line","Paint with big brushes","Pick up pompoms with tongs"],"Copies a vertical stroke"],
+lan:["Clearer speech",["Model words clearly. Don't correct directly; repeat it the right way","Rhyming books and songs","Toy phone conversations"],"More of their speech is understood by family"],
+thi:["Counting and concepts",["Count stairs, apples and steps out loud","One-to-one: 'One for you, one for teddy'","Opposites: up/down, open/shut"],"Understands 'one' versus 'lots'"],
+soc:["Empathy in action",["Talk about characters' feelings in stories","Comfort-a-toy play","Thank-you routines"],"Shows concern when others are upset"],
+att:["Planning and memory",["Plan the day with a picture schedule","Hide 2–3 toys and remember where","3-picture sequence cards"],"Remembers simple plans"],
+sel:["Mealtime independence",["Serve themselves from a bowl with a spoon","Fork for soft foods","Carry their plate to the bench"],"Feeds self with less mess"]},
+["Speech hard for you to understand, or wondering about hearing? Ask for a hearing test. It's the first step for any speech concern.","Start the 30-month checklist next month."]],
+[30,"2 yr 6 mo","30-month milestone check","There's no routine Australian health check at 30 months, but CDC added a 30-month checklist for a reason: it catches concerns between the 2- and 3-year checks. Complete it, and contact your nurse or GP if anything worries you.",{
+sen:["Purposeful sensory play",["Cooking: measure, pour, mix","Funnels and tubes at water play","Sensory walk, describing what they feel"],"Explores and describes with the senses"],
+mot:["Jumping and twisting",["Jump off the ground with both feet","Doorknobs and lids (supervised)","Turn book pages one at a time"],"Jumps with both feet, twists lids, turns pages singly"],
+lan:["About 50 words",["Update the Word Log","'What is this?' in books","Model 'I', 'me', 'we' and action words"],"About 50 words, phrases with an action word, says I/me/we"],
+thi:["Pretend and two steps",["Feed a doll a block as 'food'","2-step instructions in play","'Which one is red?'"],"Pretends with objects, follows 2-step instructions, knows 1 colour"],
+soc:["Playing with peers",["Regular peer play","Celebrate 'Look at me!'","Clean-up routines"],"Plays next to, and sometimes with, other children"],
+att:["Self-control",["Ring-a-ring-a-rosie and other simple rule games","Taking turns on the slide","Practise using a calm-down corner"],"Waits for a short turn with reminders"],
+sel:["Dressing",["Take off loose pants or an open jacket alone","Put on a hat and Velcro shoes","Wash hands with reminders"],"Takes some clothes off by themselves"]},
+["Complete the 30-month milestone checklist.","Concerned? Contact your child health nurse, GP or Pregnancy, Birth and Baby (see Who to call).","Teeth: brush twice daily, keep water as the main drink, and no bottle in bed."]],
+[31,"2 yr 7 mo","Imagination expands","Pretend play develops storylines and roles. Sentences get longer.",{
+sen:["Art and texture",["Paint with sponges, leaves and toy cars","Mould kinetic sand or damp sand","Make a texture book together"],"Enjoys creating with different materials"],
+mot:["Climbing and pedalling",["Tricycle: push with feet first, then try pedals","Small playground ladder","Stairs holding the rail"],"Climbs well and may begin pedalling"],
+lan:["Longer sentences",["'What happened?' after events","Role-play phone calls","Longer stories with simple plots"],"Uses 3–4-word sentences"],
+thi:["Independent sorting",["Sort toys by type into bins","Memory game with 4 pairs","Build a block road for cars"],"Sorts by colour, shape or type"],
+soc:["Roles",["Dress-ups: doctor, chef, firefighter","Take turns being 'parent' and 'baby' in pretend play","Talk about rules: 'We take turns'"],"Takes on simple roles in pretend play"],
+att:["Simple rules",["Follow the leader","Red light, green light","Finish a puzzle before choosing another"],"Follows simple game rules briefly"],
+sel:["Toileting",["Toilet reminders: on waking, after meals, before outings","Wash hands after the toilet","Choose undies together"],"Day toileting progressing (night dryness comes later)"]},
+["Night-time dryness can take months or years after day training. That's normal.","SunSmart: broad-brim hat, shade and sunscreen."]],
+[32,"2 yr 8 mo","Who, what, where?","Questions multiply. Your child may call friends by name and enjoy simple turn-taking games.",{
+sen:["Listening",["Listening walk: count the sounds you hear","Guess the sound: shake hidden objects in a box","Inside voice and outside voice game"],"Identifies familiar sounds"],
+mot:["Fine motor",["Thread large beads","Roll playdough snakes and balls","Draw circles together"],"Strings large beads and may copy a circle"],
+lan:["Wh- questions",["Answer patiently, and sometimes turn it back: 'Where do you think?'","Who/what/where questions in books","Talk about friends by name"],"Asks who, what and where questions"],
+thi:["Memory and sequence",["Retell a short story with 3 pictures","Patterns: red, blue, red... what comes next?","Hide and seek (they hide)"],"Recalls parts of familiar stories"],
+soc:["Turn-taking games",["Simple colour-matching board game with dice","Practise 'Can I have a turn?'","Name kind behaviour when you see it"],"Takes turns in simple games with support"],
+att:["Waiting longer",["'Wait' games with a fun reward","Plan-do-review: 'What will you play? What did you do?'","Finish a drawing before starting the next"],"Waits a little longer for things they want"],
+sel:["Dressing",["Put on loose pants and a jacket","Use a fork","Help pack their own bag for outings"],"Puts on some clothes with help"]},
+["Starting childcare or kindy? Get an immunisation history statement. Some states have 'No Jab, No Play' enrolment rules.","Kindy or preschool planning: check your state's age rules."]],
+[33,"2 yr 9 mo","Conversation partner","Back-and-forth conversations stretch to two or more turns. Friendships start to matter.",{
+sen:["Self-regulation tools",["Calm-down tools: squeeze ball, hug, slow breaths","Swings and roundabouts","Glitter jar to watch and calm"],"Uses a calm-down strategy with reminders"],
+mot:["Balance",["Stand on one foot holding your hands","Hop like a bunny (two feet)","Tricycle pedalling"],"Balances briefly and may pedal"],
+lan:["Conversation",["Mealtime conversations with 2+ back-and-forths","Talk about the day at bedtime","Make up silly stories together"],"Short conversations"],
+thi:["Reasoning",["'Why do you think...?' questions","Simple science: what melts in the sun?","Grow seeds on damp cotton wool"],"Starts asking 'why?'"],
+soc:["Friendship",["Invite the same friend over regularly","Talk about how others feel","Puppet role-play of common problems"],"Joins other children to play"],
+att:["Following plans",["3-step picture treasure hunt","Picture recipe cards for cooking","Clean up from a picture list"],"Follows 2-step instructions reliably"],
+sel:["Independence",["Pour their own water from a small jug","Brush teeth with less help (you check)","Try putting shoes on"],"More self-care with less help"]},
+["Plan the 3-year check (NSW, ACT and most states) or the 3.5-year visit (Victoria).","From 3 years: 10–13 hours of sleep, which may include a nap."]],
+[34,"2 yr 10 mo","Big feelings, big ideas","Pretend play, emotions and empathy are getting more complex. Children start to understand simple rules and the reasons for them.",{
+sen:["Multisensory art",["Collage with natural materials","Foam painting in the bath","Homemade instruments band"],"Enjoys creative sensory activities"],
+mot:["Stairs and climbing",["Stairs: try alternating feet with the rail","Climb and slide at the playground on their own","Throw and catch a bean bag"],"Climbs well and may alternate feet on stairs"],
+lan:["Describing actions",["Picture talk: who is it, what are they doing, where are they?","Retell daily events in order","I spy with first sounds"],"Says what action is happening in a picture"],
+thi:["Drawing and concepts",["Draw circles together","Same-or-different games","Count objects to 3–5"],"Draws a circle when shown. Counts a few objects"],
+soc:["Empathy and rules",["Explain rules simply: 'We hold hands because cars are fast'","Praise sharing and helping","Talk through disagreements"],"Shows empathy and is beginning to understand rules"],
+att:["Self-control",["Simon says with 2 actions","Plan a simple project together (build a cubby)","Visual timer for transitions"],"Stops and starts on cue in games"],
+sel:["Mealtime",["Fork and spoon well","Help make simple snacks: spread, peel a banana","Wipe up their own spills"],"Uses a fork"]},
+["Kitchen safety: hot drinks away from edges and pot handles turned in.","From 3 years: aim for 180 minutes of activity a day, including 60 minutes of energetic play."]],
+[35,"2 yr 11 mo","Almost three","Getting ready for the 3-year milestones. Many children are ready for group settings such as kindy or preschool programs.",{
+sen:["Outdoor adventures",["Bush walk or beach exploring (sun-safe)","Puddle jumping in gumboots","Garden digging"],"Explores confidently and responds to safety warnings"],
+mot:["Threading and dressing",["Thread a macaroni necklace","Jacket 'flip trick' to put it on","Kicking and throwing games"],"Strings items and puts on loose clothes"],
+lan:["Name and clarity",["Practise saying their first name and age","Name songs","'Tell Nanna what happened' stories"],"Says first name. Others understand them most of the time"],
+thi:["Understanding safety",["Talk about 'hot' and practise stopping when warned","Sort by two features (red cars and blue cars)","Simple board games"],"Avoids touching hot things when warned"],
+soc:["Separation",["Short separations with familiar carers","A predictable goodbye ritual at childcare","Books about starting kindy"],"Calms within about 10 minutes after you leave"],
+att:["Attention and planning",["A craft project over two sessions","Plan-do-review","Listening games"],"Concentrates longer on chosen activities"],
+sel:["Self-care",["Pull pants up after the toilet","Wash and dry hands alone","Choose and put on clothes"],"Puts on some clothes by themselves"]},
+["Start the 3-year milestone checklist.","Kindy enrolment: check your state's rules and immunisation requirements."]],
+[36,"3 years","3-year check","Final checkpoint of this plan. Complete the 3-year checklist and attend your state's 3-year child health check (3.5 years in Victoria).",{
+sen:["Integrating the senses",["Obstacle course with a set order","Cooking projects","Nature play"],"Uses senses to learn and solve problems"],
+mot:["Fine and gross skills",["Thread beads or macaroni","Put on loose pants and a jacket","Use a fork at meals"],"Strings items, puts on some clothes, uses a fork"],
+lan:["Conversation",["Conversations with 2+ exchanges","Who/what/where/why questions","Describe what's happening in pictures"],"Converses, asks wh- questions, says first name, mostly understood"],
+thi:["Drawing and safety",["Draw a circle","Practise responding to safety warnings","Puzzles"],"Draws a circle when shown. Avoids hot objects when warned"],
+soc:["Joining in",["Childcare drop-off routine","Join other children's play","Talk about feelings"],"Calms within 10 minutes after you leave. Joins other children"],
+att:["Rules and waiting",["Games with simple rules","Waiting for turns","Planning together"],"Follows simple rules and waits for a turn"],
+sel:["Growing independence",["Daytime toileting routine","Dressing practice","Fork and spoon"],"Doing more for themselves every week"]},
+["3-year child health check (NSW, ACT and most states). Victoria: 3.5-year Key Ages and Stages visit.","Coming up: 4-year vaccines (DTPa-IPV), the 4-year check, and preschool vision screening (e.g., StEPS in NSW).","Preschooler guidelines: 10–13 hours of sleep and no more than 1 hour of screens a day."]]];
+const CP=[15,18,24,30,36];
+const AEG=[["Your child isn't doing one or more of these items yet","a check-in is worthwhile."],["Loses skills they once had (words, gestures, play, walking)","see your GP promptly. Don't wait for the next check."],["You're worried about their hearing or vision","ask for a hearing or vision assessment."],["Rarely responds to their name, makes little eye contact, or doesn't share interest or enjoyment with you","raise it with your nurse or GP and ask about a social-communication screen."],["Your gut feeling says something isn't right","your concern is valid on its own. Book a check."]];
+const AE18=[["Not walking","GP or child health nurse."],["Not saying single words","GP, child health nurse or speech pathologist, plus a hearing check."],["Not responding to everyday instructions like 'Wave bye-bye' or 'Give me the ball'","GP or child health nurse."],["Not pointing to show you things, or not copying others","ask about a social-communication (autism) screen."]];
+const AE24=[["Not saying about 50 different words","speech pathologist (no referral needed) plus a hearing check."],["Not putting 2 or more words together ('More drink', 'Mum up')","speech pathologist plus a hearing check."],["Not coming to you for affection or comfort","maternal and child health nurse or GP."],["Not understanding simple words or instructions","GP plus a hearing check."],["Not enjoying pretend play, or not running","maternal and child health nurse or GP."]];
+const AE36=[["Not speaking in short sentences, or speech very unclear to family","speech pathologist plus a hearing check."],["Doesn't understand simple instructions","GP or child health nurse."],["No interest in pretend play or other children","GP or child health nurse."],["Falls a lot or has trouble with stairs, or can't work simple toys","GP; may refer to a physiotherapist or occupational therapist."]];
+const CK={12:{label:"12 months (starting point)",cats:[["Social/Emotional",["Plays games with you, like pat-a-cake"]],["Language/Communication",["Waves 'bye-bye'","Calls a parent 'mama' or 'dada' or another special name","Understands 'no' (pauses briefly or stops when you say it)"]],["Cognitive",["Puts something in a container, like a block in a cup","Looks for things they see you hide, like a toy under a blanket"]],["Movement/Physical",["Pulls up to stand","Walks, holding on to furniture","Drinks from a cup without a lid, as you hold it","Picks things up between thumb and pointer finger, like small bits of food"]]]},
+15:{label:"15 months",cats:[["Social/Emotional",["Copies other children while playing, like taking toys out of a container when another child does","Shows you an object they like","Claps when excited","Hugs stuffed doll or other toy","Shows you affection (hugs, cuddles, or kisses you)"]],["Language/Communication",["Tries to say one or two words besides 'mama' or 'dada', like 'ba' for ball or 'da' for dog","Looks at a familiar object when you name it","Follows directions given with both a gesture and words","Points to ask for something or to get help"]],["Cognitive",["Tries to use things the right way, like a phone, cup, or book","Stacks at least two small objects, like blocks"]],["Movement/Physical",["Takes a few steps on their own","Uses fingers to feed themselves some food"]]]},
+18:{label:"18 months",ae:AE18,cats:[["Social/Emotional",["Moves away from you, but looks to make sure you are close by","Points to show you something interesting","Puts hands out for you to wash them","Looks at a few pages in a book with you","Helps you dress them by pushing arm through sleeve or lifting up foot"]],["Language/Communication",["Tries to say three or more words besides 'mama' or 'dada'","Follows one-step directions without any gestures, like giving you the toy when you say 'Give it to me'"]],["Cognitive",["Copies you doing chores, like sweeping with a broom","Plays with toys in a simple way, like pushing a toy car"]],["Movement/Physical",["Walks without holding on to anyone or anything","Scribbles","Drinks from a cup without a lid and may spill sometimes","Feeds themselves with their fingers","Tries to use a spoon","Climbs on and off a couch or chair without help"]]]},
+24:{label:"2 years",ae:AE24,cats:[["Social/Emotional",["Notices when others are hurt or upset, like pausing or looking sad when someone is crying","Looks at your face to see how to react in a new situation"]],["Language/Communication",["Points to things in a book when you ask, like 'Where is the bear?'","Says at least two words together, like 'More milk'","Points to at least two body parts when you ask them to show you","Uses more gestures than just waving and pointing, like blowing a kiss or nodding yes"]],["Cognitive",["Holds something in one hand while using the other hand, e.g., holding a container and taking the lid off","Tries to use switches, knobs, or buttons on a toy","Plays with more than one toy at the same time, like putting toy food on a toy plate"]],["Movement/Physical",["Kicks a ball","Runs","Walks (not climbs) up a few stairs with or without help","Eats with a spoon"]]]},
+30:{label:"30 months",cats:[["Social/Emotional",["Plays next to other children and sometimes plays with them","Shows you what they can do by saying 'Look at me!'","Follows simple routines when told, like helping to pick up toys when you say 'It's clean-up time'"]],["Language/Communication",["Says about 50 words","Says two or more words together, with one action word, like 'Doggie run'","Names things in a book when you point and ask 'What is this?'","Says words like 'I', 'me', or 'we'"]],["Cognitive",["Uses things to pretend, like feeding a block to a doll as if it were food","Shows simple problem-solving skills, like standing on a small stool to reach something","Follows two-step instructions like 'Put the toy down and close the door'","Shows they know at least one colour, like pointing to a red crayon when you ask 'Which one is red?'"]],["Movement/Physical",["Uses hands to twist things, like turning doorknobs or unscrewing lids","Takes some clothes off by themselves, like loose pants or an open jacket","Jumps off the ground with both feet","Turns book pages, one at a time, when you read to them"]]]},
+36:{label:"3 years",ae:AE36,cats:[["Social/Emotional",["Calms down within 10 minutes after you leave, like at a childcare drop-off","Notices other children and joins them to play"]],["Language/Communication",["Talks with you in conversation using at least two back-and-forth exchanges","Asks 'who', 'what', 'where', or 'why' questions, like 'Where is mummy/daddy?'","Says what action is happening in a picture or book when asked, like 'running', 'eating', or 'playing'","Says first name, when asked","Talks well enough for others to understand, most of the time"]],["Cognitive",["Draws a circle, when you show them how","Avoids touching hot objects, like a stove, when you warn them"]],["Movement/Physical",["Strings items together, like large beads or macaroni","Puts on some clothes by themselves, like loose pants or a jacket","Uses a fork"]]]}};
+const HS=[[12,"1 year",[["Vaccines","12-month vaccines","Meningococcal ACWY; MMR; pneumococcal (Prevenar 20). Meningococcal B for Aboriginal and Torres Strait Islander children."],["Health check","12-month child health check","Growth, development, feeding, teeth. Bring your state's child health record (e.g., NSW Blue Book)."],["Nutrition","Cow's milk and cups","If not breastfed: cow's milk up to 500 mL/day (ages 1–5). Use cups, not bottles. Water is the main drink."],["Vaccines","Influenza (yearly)","Free each year from 6 months to under 5 years. First year, if under 2: 2 doses 4 weeks apart."]]],
+[18,"1 yr 6 mo",[["Vaccines","18-month vaccines","DTPa (diphtheria, tetanus, whooping cough); Hib; MMRV (measles, mumps, rubella, chickenpox). Hepatitis A for Aboriginal and Torres Strait Islander children in WA, NT, SA, Qld."],["Health check","18-month child health check","All states. Growth, development, social communication; hearing risk assessment (Vic)."],["Development","Social-communication (autism) screen","Commonly 12, 18 and 24 months (e.g., SACS-R in Vic; M-CHAT-R/F). Ask if not offered."],["Teeth","Start low-fluoride toothpaste","Pea-sized amount, twice daily, soft child brush. Spit, don't rinse."]]],
+[24,"2 years",[["Vaccines","Influenza (yearly)","Annual dose before winter."],["Health check","2-year child health check","All states."],["Development","Social-communication (autism) screen","Second screen commonly at 24 months."],["Growth","Switch to CDC growth charts","WHO charts 0–2 years; CDC charts 2–18 years. Weigh and measure about once a year after 2."],["Nutrition","Reduced-fat milk suitable","From 2 years (Australian Dietary Guidelines)."],["Screens","Screen limit begins","No more than 1 hour/day of sedentary screen time from 2; less is better."],["Toileting","Watch for toilet readiness","Usually 2–3 years; some from 18 months. No rush."]]],
+[30,"2 yr 6 mo",[["Development","30-month milestone check","No routine Australian visit; complete the checklist and raise concerns."]]],
+[36,"3 years",[["Vaccines","Influenza (yearly)","Annual dose before winter."],["Health check","3-year child health check","NSW, ACT and most states."],["Sleep/activity","Preschooler guidelines","Sleep 10–13 h; 180 min activity incl. 60 min energetic; screens no more than 1 h/day."]]],
+[42,"3 yr 6 mo",[["Health check","3.5-year Key Ages and Stages visit","Victoria."]]],
+[48,"4 years",[["Vaccines","4-year vaccines","DTPa-IPV. Hepatitis A dose 2 for eligible Aboriginal and Torres Strait Islander children (WA, NT, SA, Qld). Pneumococcal catch-up for some."],["Health check","4-year check and vision screening","e.g., NSW Blue Book 4-year check; StEPS vision screening (NSW)."]]]];
+const FND=[["Back-and-forth talk","Notice what your child is interested in, respond and take turns. Then wait so they can answer with a look, a gesture or a word.","Lots of conversational turns every day. Count turns, not words.","Children with more adult-child conversational turns showed stronger language-area brain activity, independent of how many words adults spoke (Romeo et al., 2018)."],
+["Daily shared reading","Several short, cosy sessions. Repeat favourites, let your child turn pages and point, ask simple questions and add a word.","Every day: 2–3 short sessions of 5–15 minutes, led by your child's interest.","Quality and repetition beat volume. Many books a day is not needed."],
+["Active play","Varied movement spread through the day: walking, climbing, chasing, dancing, playground time.","At least 180 minutes a day (from 3 years, including 60 minutes of energetic play). Not strapped in (pram, car seat, highchair) for more than 1 hour at a time.","Australian 24-Hour Movement Guidelines for the Early Years."],
+["Sleep","A calm, consistent bedtime routine, consistent wake time, and screens out of the bedroom.","1–2 years: 11–14 hours in 24 hours, including naps. 3–5 years: 10–13 hours.","Australian 24-Hour Movement Guidelines for the Early Years."],
+["Screens","Replace screen time with talk, books, play and outdoors. If screens are used after 2, watch together and talk about it.","Under 2: no sedentary screen time. 2–5 years: no more than 1 hour a day, and less is better.","Australian 24-Hour Movement Guidelines. (Video calls with family are widely treated as different, because they are two-way.)"],
+["Child-led play and the outdoors","Daily floor and outdoor time with real objects and simple open-ended toys. Stay near, follow their lead and don't rush in to fix things.","Some unhurried, child-led play every day. Rotate a small set of toys.","Exploration, persistence and problem-solving develop when children choose and lead."],
+["Warm limits and emotion coaching","Name feelings, stay calm and close during big emotions, keep a few simple rules, and talk things through once your child is calm.","Consistent responses most of the time. Repairing after a hard moment counts too.","Toddler tantrums are developmentally normal. Self-regulation is learned by co-regulating with a calm adult."],
+["Health basics and your wellbeing","Vaccines, child health checks, teeth, nutrition and home safety, and look after yourself.","See the health schedule. If you're struggling, call Pregnancy, Birth and Baby (see Who to call).","A rested, supported parent finds serve-and-return far easier."]];
+const PRIN=["Milestones are what about 3 in 4 children can do by an age. They're a guide for noticing, not a pass/fail test.","'Emerging' counts as progress. Compare your child with their own last month, not with other children.","Born more than 3 weeks early? Use corrected age for checklists (commonly used until about 2 years). Add weeks early at the top and this page works it out.","Bilingual family? Count words across all languages together. Bilingualism does not cause language delay.","If your child doesn't meet one or more milestones, or has lost skills, talk to your nurse or GP early. Acting early makes a real difference."];
+const TRACK=[["Weekly, 2–3 minutes (e.g., Sunday night)",["Tick each area you played in this week (aim for balance, not perfection)","Foundations: days with shared reading and outdoor play, average screen time, average sleep","One sentence: 'Something new I noticed'"]],["Monthly, 10 minutes on the 'month-birthday'",["Tick the activities you tried from that month's list","Mark each watch-for skill: Yes / Emerging / Not yet","Add new words to the Word Log","Record a 1–2 minute phone video of play, talking and moving. Clinicians find these very useful"]],["Checkpoints at 15, 18, 24, 30 and 36 months",["Complete the milestone checklist (the same items are in the Blue Book)","Take it, plus the Word Log and a video, to the child health check or your GP","Record vaccines and growth"]],["Any time: don't wait",["Lost skills, hearing worries or any red flag: act now (see Act early)","Trust your instincts. You know your child best"]]];
+const INTEG=[["Shared reading","Language, thinking (story order), social-emotional (closeness), attention."],["Music and movement","Senses (hearing, balance), motor (dancing, clapping), language (rhythm, rhyme), joy and connection."],["Outdoor play","All senses, varied terrain for motor skills, discovery and problem solving, attention drawn by novelty."],["Mealtimes","Taste and texture, self-feeding, food words and requests, family connection, choices."],["Everyday chores","Imitation, fine and gross motor, sequencing, language, pride and belonging. Toddlers love real jobs."],["Pretend play","Symbolic thinking, language, empathy, planning and self-regulation."],["Serve and return","Every area benefits from warm, responsive back-and-forth interaction."]];
+const CHG=[["Word-count targets (15,000–30,000+ words a day)","Aim for lots of back-and-forth conversational turns.","Conversational turns, not the sheer number of adult words, predicted language-related brain function (Romeo et al., Psychological Science 2018)."],["Read 10–15+ books a day","Daily shared reading in 2–3 short, interactive sessions. Repeat favourites.","Interaction quality and routine matter. Very high book targets aren't evidence-based and can make reading feel like a chore."],["Respond within 2–5 seconds, every time","Respond warmly and promptly most of the time, and repair when you miss.","Responsiveness matters, but no evidence supports a precise number of seconds. Perfection isn't required."],["Follows 2-step directions at 9 months","1-step directions with a gesture by about 15 months, 1-step without a gesture by about 18 months, 2-step by about 30 months.","CDC 2022 milestones (what about 75% of children do by each age)."],["Sustains attention 15–20 minutes at 12 months","Attention grows gradually and depends heavily on interest. There's no minutes target.","No validated minute targets exist for toddlers. Use the CDC/Blue Book items instead."],["Says 5–10 words at 12 months (2–6 at 10 months)","About 12 months: 'mama/dada' or a special name. 15 months: 1–2 other words. 18 months: 3 or more. 2 years: 2-word phrases (about 50 words plus 2-word phrases is the marker for seeking help). 30 months: about 50 words.","CDC 2022, Raising Children Network and Speech Pathology Australia. The normal range is wide."],["8–12 months is THE critical window for the frontal lobe","The prefrontal cortex keeps developing into early adulthood. Toddler years are a period of rapid growth, not a window that slams shut.","There's no single missed window. Everyday experiences keep shaping development."],["Monthly milestones as targets","Monthly 'watch-for' skills are emerging skills. Formal checks happen at 12, 15, 18, 24, 30 and 36 months.","Milestones describe ranges. For example, healthy children walk alone anywhere from 8.2 to 17.6 months (WHO Motor Development Study)."],["No guidance on prematurity","If your child was born more than 3 weeks early, use their corrected age for checklists (commonly until about 2 years).","CDC checklist guidance."],["Development only","Adds Self-Care & Daily Living, plus Australian vaccines, child health checks, teeth, nutrition, sleep and safety.","In toddlers, health, sleep, feeding and safety are closely tied to development."]];
+const SRC=["CDC 'Learn the Signs. Act Early.' milestone checklists (2022 revision, incl. 15 and 30 months); Zubler et al., Pediatrics 2022","Australian Government. National Immunisation Program Schedule, current from October 2026","Australian 24-Hour Movement Guidelines for the Early Years (Birth to 5 Years)","NSW Health. Child health checks (Blue Book): 12 m, 18 m, 2 y, 3 y, 4 y","Better Health Channel (Vic). Maternal and Child Health Key Ages and Stages","Raising Children Network. Language delay (toddlers)","Speech Pathology Australia. Late talkers fact sheet","Romeo RR et al. Beyond the 30-million-word gap. Psychological Science 2018","WHO Multicentre Growth Reference Study. Motor Development Study: windows of achievement. Acta Paediatr 2006","Better Health Channel. Dental care and fluoride (toothpaste from 18 months)","Children's Health Queensland. Kids, cow's milk and anaemia","Royal Children's Hospital Melbourne. Choking, suffocation and strangulation prevention","Royal Children's Hospital Melbourne. Growth charts (WHO 0–2 y, CDC 2–18 y)","Royal Life Saving Society Australia. Keep Watch (child drowning)","healthdirect. Toilet training","Barbaro J et al. SACS-R diagnostic accuracy, JAMA Netw Open 2022 (Victorian MCH)","Raising Children Network. Child car seats (6 months–4 years)"];
+
+// ---------- state ----------
+const LK="tdp-state-v1";
+let S={a:{},w:{},n:{},c:{},h:{},words:[],dob:"",wks:0,t:0};
+try{const s=JSON.parse(localStorage.getItem(LK)||"null");if(s&&typeof s==="object")S=Object.assign(S,s)}catch(e){}
+let db=null,uid=null,ready=false,saveT=null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const setSync=t=>{$("#sync").textContent=t};
+setSync("Your ticks are saved in this browser.");
+function save(){S.t=Date.now();try{localStorage.setItem(LK,JSON.stringify(S))}catch(e){}
+ if(db&&uid&&ready){clearTimeout(saveT);saveT=setTimeout(()=>{db.doc("data/users/"+uid+"/state").set(JSON.parse(JSON.stringify(S))).then(()=>setSync("Your ticks are saved to your Claude account, so they follow you between devices.")).catch(()=>setSync("Couldn't save to your account just now. Your ticks are kept in this browser."))},600)}}
+
+// ---------- age ----------
+function localToday(){const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())}
+function parseD(s){const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");return m?new Date(+m[1],+m[2]-1,+m[3]):null}
+function monthsBetween(a,b){let m=(b.getFullYear()-a.getFullYear())*12+b.getMonth()-a.getMonth();if(b.getDate()<a.getDate())m--;return m}
+function addM(d,n){const x=new Date(d.getFullYear(),d.getMonth()+n,1);const last=new Date(x.getFullYear(),x.getMonth()+1,0).getDate();x.setDate(Math.min(d.getDate(),last));return x}
+const fmtD=d=>d.toLocaleDateString("en-AU",{day:"numeric",month:"short",year:"numeric"});
+const fmtAge=m=>m<12?m+" mo":Math.floor(m/12)+" yr"+(m%12?" "+(m%12)+" mo":"");
+function ageInfo(){const dob=parseD(S.dob);if(!dob)return null;const t=localToday();const act=monthsBetween(dob,t);const w=Math.max(0,+S.wks||0);
+ const cd=new Date(dob.getFullYear(),dob.getMonth(),dob.getDate()+w*7);const cor=monthsBetween(cd,t);const useCor=w>3&&act<24;
+ const plan=useCor?cor:act;return{dob,act,cor,w,useCor,plan,month:Math.min(36,Math.max(13,plan+1))}}
+function renderAge(){const a=ageInfo(),o=$("#ageOut");
+ if(!a){o.textContent="Add a date of birth to see their current and corrected age.";return}
+ if(a.act<0){o.textContent="That date is in the future.";return}
+ let t="Age now: "+fmtAge(a.act)+".";if(a.w>3)t+=" Corrected age: "+fmtAge(Math.max(0,a.cor))+(a.useCor?" (used for checklists).":" (the plan uses corrected age until about 2 years).");
+ o.innerHTML=esc(t)+(a.plan>=12&&a.plan<=36?'<br><button class="btn sun" id="goNow">Go to Month '+a.month+'</button>':"");
+ const g=$("#goNow");if(g)g.onclick=()=>{cur=a.month;location.hash="months";renderMonths(true)}}
+
+// ---------- months ----------
+let cur=13,ckCur=15;
+const mIdx=n=>M.findIndex(m=>m[0]===n);
+function mProg(n){const arr=S.a["m"+n]||{};let d=0;for(const k of K)for(let i=0;i<3;i++)if(arr[k+i])d++;return d}
+function renderRuler(){const a=ageInfo();$("#ruler").innerHTML=M.map(m=>{const p=mProg(m[0]);return '<button class="mcell'+(CP.includes(m[0])?" cp":"")+(a&&a.plan+1===m[0]?" now":"")+'" data-m="'+m[0]+'" aria-pressed="'+(m[0]===cur)+'" aria-label="Month '+m[0]+', '+m[1]+', '+p+' of 21 activities"><b>'+m[0]+'</b><small>'+m[1]+'</small><div class="bar"><i style="width:'+(p/21*100)+'%"></i></div></button>'}).join("")}
+function renderMonths(scroll){renderRuler();const m=M[mIdx(cur)];const p=mProg(cur);const arr=S.a["m"+cur]||{},wf=S.w["m"+cur]||{};
+ let h='<div class="mhead"><div><div class="kicker">Month '+m[0]+' · '+m[1]+'</div><h2>'+m[2]+'</h2><p class="ov">'+m[3]+'</p></div><div class="meter"><b>'+p+'</b> of 21 activities tried<div class="bar"><i style="width:'+(p/21*100)+'%"></i></div></div></div>';
+ if(CP.includes(cur))h+='<div class="cpnote"><span>Checkpoint month: complete the '+CK[cur].label+' milestone checklist.</span><button class="btn" data-ck="'+cur+'">Open the checklist</button></div>';
+ if(cur===13)h+='<div class="cpnote"><span>Starting point: the 12-month milestone checklist is your baseline.</span><button class="btn" data-ck="12">Open the checklist</button></div>';
+ h+='<div class="tools"><button class="btn ghost" id="openAll">Open all</button><button class="btn ghost" id="closeAll">Close all</button></div><div class="grid">';
+ for(const k of K){const d=m[4][k];const n=[0,1,2].filter(i=>arr[k+i]).length;
+  h+='<details class="dom pal-'+k+'" open><summary><div><div class="dname">'+D[k][0]+'</div><h3>'+d[0]+'</h3></div><span class="cnt'+(n===3?" full":"")+'">'+n+' of 3</span></summary><div class="dbody">';
+  d[1].forEach((t,i)=>{h+='<label class="act"><input type="checkbox" data-a="'+k+i+'"'+(arr[k+i]?" checked":"")+'><span>'+t+'</span></label>'});
+  h+='<div class="watch"><p><b>Watch for:</b> '+d[2]+'</p><div class="seg" role="group" aria-label="Watch-for status">'+[["y","Yes"],["e","Emerging"],["n","Not yet"]].map(([v,l])=>'<button data-w="'+k+'" data-v="'+v+'" aria-pressed="'+(wf[k]===v)+'">'+l+'</button>').join("")+'</div></div></div></details>'}
+ h+='<div class="health pal-hea"><div class="dname">Health & daily life (Australia)</div><ul>'+m[5].map(x=>"<li>"+x+"</li>").join("")+'</ul></div></div>';
+ h+='<div class="notes"><label for="note"><b>Something new I noticed this month</b></label><textarea id="note" placeholder="A new word, a first, a favourite game...">'+esc(S.n["m"+cur]||"")+'</textarea></div>';
+ h+='<div class="tools" style="margin-top:14px">'+(cur>13?'<button class="btn ghost" id="pm">‹ Month '+(cur-1)+'</button>':"")+(cur<36?'<button class="btn" id="nm">Month '+(cur+1)+' ›</button>':"")+'</div>';
+ $("#month").innerHTML=h;
+ if(scroll){const b=$('.mcell[data-m="'+cur+'"]');if(b)b.scrollIntoView({block:"nearest",inline:"center"})}}
+$("#ruler").addEventListener("click",e=>{const b=e.target.closest(".mcell");if(!b)return;cur=+b.dataset.m;renderMonths(true)});
+$("#prev").onclick=()=>$("#ruler").scrollBy({left:-300,behavior:"smooth"});$("#next").onclick=()=>$("#ruler").scrollBy({left:300,behavior:"smooth"});
+$("#month").addEventListener("change",e=>{const c=e.target.closest("input[data-a]");if(!c)return;const key="m"+cur;S.a[key]=Object.assign({},S.a[key]);S.a[key][c.dataset.a]=c.checked;save();
+ const det=c.closest("details"),k=c.dataset.a.slice(0,3),n=[0,1,2].filter(i=>S.a[key][k+i]).length,cn=det.querySelector(".cnt");cn.textContent=n+" of 3";cn.classList.toggle("full",n===3);
+ const p=mProg(cur);$("#month .meter b").textContent=p;$("#month .meter i").style.width=(p/21*100)+"%";renderRuler()});
+$("#month").addEventListener("click",e=>{const w=e.target.closest("button[data-w]");
+ if(w){const key="m"+cur;S.w[key]=Object.assign({},S.w[key]);const k=w.dataset.w;S.w[key][k]=S.w[key][k]===w.dataset.v?"":w.dataset.v;save();
+  w.parentNode.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(S.w[key][k]===b.dataset.v)));return}
+ const ck=e.target.closest("[data-ck]");if(ck){ckCur=+ck.dataset.ck;location.hash="checks";return}
+ if(e.target.id==="openAll"||e.target.id==="closeAll"){const o=e.target.id==="openAll";document.querySelectorAll("#month details").forEach(d=>d.open=o);return}
+ if(e.target.id==="pm"){cur--;renderMonths(true);window.scrollTo({top:$("#v-months").offsetTop-10})}
+ if(e.target.id==="nm"){cur++;renderMonths(true);window.scrollTo({top:$("#v-months").offsetTop-10})}});
+$("#month").addEventListener("input",e=>{if(e.target.id==="note"){S.n["m"+cur]=e.target.value;save()}});
+
+// ---------- checklists ----------
+function ckText(age){const c=CK[age],s=S.c["c"+age]||{};let t="Milestone checklist: "+c.label+"\n";c.cats.forEach((cat,ci)=>{t+="\n"+cat[0]+"\n";cat[1].forEach((it,i)=>{t+=(s[ci+"-"+i]?"[seen] ":"[not yet] ")+it+"\n"})});return t}
+function renderChecks(){$("#ckTabs").innerHTML=Object.keys(CK).map(a=>{const c=CK[a],s=S.c["c"+a]||{};const tot=c.cats.reduce((x,y)=>x+y[1].length,0),n=Object.values(s).filter(Boolean).length;return '<button data-age="'+a+'" aria-pressed="'+(+a===ckCur)+'">'+c.label.replace(" (starting point)","")+' · '+n+'/'+tot+'</button>'}).join("");
+ const c=CK[ckCur],s=S.c["c"+ckCur]||{};const tot=c.cats.reduce((x,y)=>x+y[1].length,0),n=Object.values(s).filter(Boolean).length;
+ let h='<div class="two"><div class="panel pal-sen"><h3>'+c.label+'</h3><p class="muted" style="margin:0">'+n+' of '+tot+' seen. Tick what you have seen your child do.</p>';
+ c.cats.forEach((cat,ci)=>{h+='<div class="cat">'+cat[0]+'</div>'+cat[1].map((it,i)=>'<label class="act"><input type="checkbox" data-c="'+ci+'-'+i+'"'+(s[ci+"-"+i]?" checked":"")+'><span>'+it+'</span></label>').join("")});
+ h+='<div class="tools" style="margin-top:12px"><button class="btn ghost" id="copyCk">Copy this checklist</button><span class="muted" id="copied" role="status"></span></div></div>';
+ h+='<div><div class="panel alert"><h3>Act early: talk to your GP or nurse if</h3><ul class="plain">'+AEG.concat(c.ae||[]).map(x=>"<li><b>"+x[0]+":</b> "+x[1]+"</li>").join("")+'</ul></div>';
+ h+='<div class="panel" style="margin-top:14px"><h3>Bring to the appointment</h3><ul class="plain"><li>This checklist</li><li>Your Word Log</li><li>A 1–2 minute video of your child playing and talking</li><li>Your questions</li><li>Your child health record (Blue Book or your state\'s equivalent)</li></ul></div></div></div>';
+ $("#ck").innerHTML=h}
+$("#ckTabs").addEventListener("click",e=>{const b=e.target.closest("button[data-age]");if(b){ckCur=+b.dataset.age;renderChecks()}});
+$("#ck").addEventListener("change",e=>{const c=e.target.closest("input[data-c]");if(!c)return;const k="c"+ckCur;S.c[k]=Object.assign({},S.c[k]);S.c[k][c.dataset.c]=c.checked;save();renderChecks()});
+$("#ck").addEventListener("click",e=>{if(e.target.id!=="copyCk")return;const out=$("#copied");navigator.clipboard.writeText(ckText(ckCur)).then(()=>out.textContent="Copied.").catch(()=>out.textContent="Copying isn't allowed here.")});
+
+// ---------- health schedule ----------
+function renderHealth(){const a=ageInfo();$("#dueNote").textContent=a?"Due dates are worked out from the date of birth you entered.":"Add a date of birth at the top to see due dates.";
+ $("#hs tbody").innerHTML=HS.map(([m,age,items])=>items.map((it,i)=>{const id="h"+m+"-"+i;return '<tr><td>'+(i===0?'<b>'+age+'</b>':"")+'</td><td><span class="tag pal-'+(TAGP[it[0]]||"soc")+'">'+it[0]+'</span><b>'+it[1]+'</b><br>'+it[2]+'</td><td class="due">'+(a?fmtD(addM(a.dob,m)):"")+'</td><td><label class="act" style="padding:0"><input type="checkbox" data-h="'+id+'"'+(S.h[id]?" checked":"")+'><span class="muted">Done</span></label></td></tr>'}).join("")).join("")}
+$("#hs").addEventListener("change",e=>{const c=e.target.closest("input[data-h]");if(!c)return;S.h=Object.assign({},S.h);S.h[c.dataset.h]=c.checked;save()});
+
+// ---------- words ----------
+function renderWords(){const w=S.words||[];$("#wl").innerHTML=w.map((x,i)=>'<li><span>'+esc(x.w)+'</span><button data-del="'+i+'" aria-label="Remove '+esc(x.w)+'">×</button></li>').join("");
+ $("#wEmpty").hidden=w.length>0;$("#wCount").textContent=w.filter(x=>!/\s/.test(x.w.trim())).length;$("#pCount").textContent=w.filter(x=>/\s/.test(x.w.trim())).length}
+$("#wf").addEventListener("submit",e=>{e.preventDefault();const v=$("#wIn").value.trim();if(!v)return;const d=localToday();S.words=(S.words||[]).concat([{w:v.slice(0,80),d:d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}]);$("#wIn").value="";save();renderWords();$("#wIn").focus()});
+$("#wl").addEventListener("click",e=>{const b=e.target.closest("button[data-del]");if(!b)return;S.words=S.words.filter((_,i)=>i!==+b.dataset.del);save();renderWords()});
+
+// ---------- static sections ----------
+const TAGP={"Vaccines":"lan","Health check":"hea","Nutrition":"sel","Development":"thi","Teeth":"sen","Growth":"att","Screens":"soc","Toileting":"mot","Sleep/activity":"mot"};
+const FPAL=["lan","sen","mot","thi","att","sel","soc","hea"];
+$("#keyrow").innerHTML=K.map(k=>'<li><i class="pal-'+k+'"></i>'+D[k][0]+'</li>').join("")+'<li><i class="pal-hea"></i>Health & daily life</li>';
+$("#fnd").innerHTML=FND.map((f,i)=>'<div class="panel pal-'+FPAL[i%8]+'"><h3>'+f[0]+'</h3><p style="margin:6px 0 0">'+f[1]+'</p><div class="target">'+f[2]+'</div><p class="muted" style="margin:0">'+f[3]+'</p></div>').join("");
+$("#ae").innerHTML=[["Any age",AEG.slice(1)],["By 18 months",AE18],["By 2 years",AE24],["By 3 years",AE36]].map(g=>'<div class="panel alert"><h3>'+g[0]+'</h3><ul class="plain">'+g[1].map(x=>"<li><b>"+x[0]+":</b> "+x[1]+"</li>").join("")+'</ul></div>').join("");
+$("#prin").innerHTML=PRIN.map(p=>"<li>"+p+"</li>").join("");
+$("#track").innerHTML=TRACK.map(t=>'<div class="cat">'+t[0]+'</div><ul class="plain">'+t[1].map(x=>"<li>"+x+"</li>").join("")+"</ul>").join("");
+$("#doms").innerHTML=K.map(k=>'<div class="panel pal-'+k+'"><h3>'+D[k][1]+'</h3><p style="margin:6px 0 0">'+D[k][2]+'</p></div>').join("")+'<div class="panel pal-hea"><h3>Health & daily life</h3><p style="margin:6px 0 0">Vaccines, child health checks, teeth, nutrition, sleep and safety for that month, based on Australian schedules.</p></div>';
+$("#integ tbody").innerHTML=INTEG.map(r=>"<tr><td><b>"+r[0]+"</b></td><td>"+r[1]+"</td></tr>").join("");
+$("#chg tbody").innerHTML=CHG.map(r=>"<tr><td>"+r[0]+"</td><td><b>"+r[1]+"</b></td><td>"+r[2]+"</td></tr>").join("");
+$("#src").innerHTML=SRC.map(s=>"<li>"+s+"</li>").join("");
+
+// ---------- routing ----------
+const VIEWS=["months","checks","foundations","health","act-early","words","guide"];
+function route(){let v=location.hash.slice(1);if(!VIEWS.includes(v))v="months";
+ VIEWS.forEach(x=>$("#v-"+x).classList.toggle("on",x===v));
+ document.querySelectorAll("nav.tabs a").forEach(a=>a.setAttribute("aria-current",a.getAttribute("href")==="#"+v?"page":"false"));
+ if(v==="months")renderMonths(true);if(v==="checks")renderChecks();if(v==="health")renderHealth();if(v==="words")renderWords()}
+window.addEventListener("hashchange",route);
+function renderAll(){$("#dob").value=S.dob||"";$("#wks").value=S.wks||0;renderAge();route()}
+$("#dob").addEventListener("change",e=>{S.dob=e.target.value;save();renderAge();const a=ageInfo();if(a&&a.plan>=12&&a.plan<=36)cur=a.month;route()});
+$("#wks").addEventListener("change",e=>{S.wks=Math.max(0,Math.min(20,+e.target.value||0));save();renderAge();route()});
+{const a=ageInfo();if(a&&a.plan>=12&&a.plan<=36)cur=a.month}
+renderAll();
+
+// ---------- account sync ----------
+if(window.claude&&claude.use){Promise.all([claude.use("db"),claude.use("user")]).then(async([d,u])=>{
+ if(!d||!u)return;let id;try{id=await u.id()}catch(e){return}if(!id)return;db=d;uid=id;
+ const timer=setTimeout(()=>setSync("Couldn't reach your account just now. Your ticks are kept in this browser."),10000);
+ try{const snap=await db.doc("data/users/"+uid+"/state").get();clearTimeout(timer);
+  if(snap.exists){const r=snap.data();if(r&&(r.t||0)>(S.t||0)){S=Object.assign({a:{},w:{},n:{},c:{},h:{},words:[],dob:"",wks:0,t:0},JSON.parse(JSON.stringify(r)));try{localStorage.setItem(LK,JSON.stringify(S))}catch(e){}renderAll()}
+   ready=true;if((S.t||0)>(r&&r.t||0))save();else setSync("Your ticks are saved to your Claude account, so they follow you between devices.")}
+  else if(!snap.metadata||snap.metadata.fromCache===false){ready=true;if(S.t)save();else setSync("Your ticks will be saved to your Claude account.")}
+ }catch(e){clearTimeout(timer);setSync("Couldn't reach your account just now. Your ticks are kept in this browser.")}
+}).catch(()=>{})}
+}
+</script>
+</body>
+</html>
