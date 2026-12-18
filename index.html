@@ -529,7 +529,7 @@ const fmtD=d=>d.toLocaleDateString("en-AU",{day:"numeric",month:"short",year:"nu
 const fmtAge=m=>m<12?m+" mo":Math.floor(m/12)+" yr"+(m%12?" "+(m%12)+" mo":"");
 function ageInfo(){const dob=parseD(S.dob);if(!dob)return null;const t=localToday();const act=monthsBetween(dob,t);const w=Math.max(0,+S.wks||0);
  const cd=new Date(dob.getFullYear(),dob.getMonth(),dob.getDate()+w*7);const cor=monthsBetween(cd,t);const useCor=w>3&&act<24;
- const plan=useCor?cor:act;return{dob,act,cor,w,useCor,plan,month:Math.min(36,Math.max(13,plan))}}
+ const plan=useCor?cor:act;return{dob,act,cor,w,useCor,plan,month:Math.min(36,Math.max(13,plan+1))}}
 function renderAge(){const a=ageInfo(),o=$("#ageOut");
  if(!a){o.textContent="Add a date of birth to see their current and corrected age.";return}
  if(a.act<0){o.textContent="That date is in the future.";return}
@@ -541,7 +541,7 @@ function renderAge(){const a=ageInfo(),o=$("#ageOut");
 let cur=13,ckCur=15;
 const mIdx=n=>M.findIndex(m=>m[0]===n);
 function mProg(n){const arr=S.a["m"+n]||{};let d=0;for(const k of K)for(let i=0;i<3;i++)if(arr[k+i])d++;return d}
-function renderRuler(){const a=ageInfo();$("#ruler").innerHTML=M.map(m=>{const p=mProg(m[0]);return '<button class="mcell'+(CP.includes(m[0])?" cp":"")+(a&&a.plan===m[0]?" now":"")+'" data-m="'+m[0]+'" aria-pressed="'+(m[0]===cur)+'" aria-label="Month '+m[0]+', '+m[1]+', '+p+' of 21 activities"><b>'+m[0]+'</b><small>'+m[1]+'</small><div class="bar"><i style="width:'+(p/21*100)+'%"></i></div></button>'}).join("")}
+function renderRuler(){const a=ageInfo();$("#ruler").innerHTML=M.map(m=>{const p=mProg(m[0]);return '<button class="mcell'+(CP.includes(m[0])?" cp":"")+(a&&a.plan+1===m[0]?" now":"")+'" data-m="'+m[0]+'" aria-pressed="'+(m[0]===cur)+'" aria-label="Month '+m[0]+', '+m[1]+', '+p+' of 21 activities"><b>'+m[0]+'</b><small>'+m[1]+'</small><div class="bar"><i style="width:'+(p/21*100)+'%"></i></div></button>'}).join("")}
 function renderMonths(scroll){renderRuler();const m=M[mIdx(cur)];const p=mProg(cur);const arr=S.a["m"+cur]||{},wf=S.w["m"+cur]||{};
  let h='<div class="mhead"><div><div class="kicker">Month '+m[0]+' · '+m[1]+'</div><h2>'+m[2]+'</h2><p class="ov">'+m[3]+'</p></div><div class="meter"><b>'+p+'</b> of 21 activities tried<div class="bar"><i style="width:'+(p/21*100)+'%"></i></div></div></div>';
  if(CP.includes(cur))h+='<div class="cpnote"><span>Checkpoint month: complete the '+CK[cur].label+' milestone checklist.</span><button class="btn" data-ck="'+cur+'">Open the checklist</button></div>';
